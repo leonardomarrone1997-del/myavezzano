@@ -1,0 +1,88 @@
+Esito QA dell'anteprima v3, eseguita il 18 dicembre 2026
+Comando: PLAYWRIGHT_BROWSERS_PATH=<webkit> node anteprima-design-v3/tools/qa-webkit.mjs http://127.0.0.1:4310/anteprima-design-v3/ <cartella>
+Motore: WebKit (il motore di Safari) via Playwright, più Chromium per i controlli del service worker.
+Server: python3 -m http.server dalla radice del repository. Schermate scelte in questa cartella, a dimensione CSS.
+
+WebKit 26.6
+OK   [iphone-390x844] nessun overflow orizzontale in 5 viste (in alto e dopo lo scroll)
+OK   [iphone-390x844] barra in basso agganciata al bordo e voci >= 44 px
+OK   [iphone-390x844] target touch >= 44 px
+OK   [iphone-390x844] campi di testo >= 16 px (niente zoom di Safari)
+OK   [iphone-390x844] prima schermata: paese, ricerca, campanella con badge, azioni rapide (coupon/attività/eventi), coupon, attività — {"paese":true,"ricerca":true,"campanella":true,"badge":true,"azioniRapide":true,"coupon":true,"attivita":true}
+OK   [iphone-390x844] foglio paesi: Tutta la Marsica + 20 paesi, dentro lo schermo — {"aperto":true,"voci":21,"top":59,"bottom":844,"ih":844,"focusSulTitolo":true}
+OK   [iphone-390x844] scelta paese: Home su Celano con la sua foto — {"saluto":"Cosa cerchi oggi a Celano?","foglioChiuso":true,"attivitaHome":3,"foto":"http://127.0.0.1:4310/anteprima-design-v3/foto/celano-testata-640.avif"}
+OK   [iphone-390x844] filtro paese in Attività: 4 attività di Celano, chip attivo — {"righe":4,"chip":"Celano 4"}
+OK   [iphone-390x844] chip paese cambia il paese globale e resta ricordato dopo il ricaricamento — righe 5, dopo reload: Tagliacozzo
+OK   [iphone-390x844] ricerca in Attività («corradini» = 2) e filtro categoria (Negozi = 8) — 2 / 8
+OK   [iphone-390x844] preferito salvato e filtro «Solo le mie preferite» — {"righe":1,"cuore":"true"}
+OK   [iphone-390x844] scheda attività: Chiama, Indicazioni, Coupon collegati — {"titolo":"Dell'Olio 1920","chiama":true,"indicazioni":"https://maps.apple.com/?daddr=42.033,13.4256&q=Dell%27Olio%201920","coupon":"Coupon collegati"}
+OK   [iphone-390x844] foglio chiuso trascinando verso il basso, scroll sbloccato
+OK   [iphone-390x844] coupon: ticket etichettati «Esempio», riscatto con codice DEMO non valido, stato usato — {"primaCoupon":{"validi":"4","ticket":4,"etichette":4},"riscatto":{"codice":"DEMO-NON-VALIDO-03","avviso":"Codice dimostrativo: non vale alla cassa."},"dopoCoupon":{"validi":"3","usati":"1","salvati":"0"}}
+OK   [iphone-390x844] coupon scaduto mostrato nella sua scheda «Scaduti» — ["scaduto"]
+OK   [iphone-390x844] ricerca globale: focus sul campo, risultati per attività ed eventi, stato vuoto — {"focusRicerca":true,"gruppi":["Attività (3)","Eventi (30)"],"d":[59,844,844],"vuota":"Nessun risultato per «zzzqqq»"}
+OK   [iphone-390x844] un risultato apre la scheda e chiude la ricerca — {"cerca":false,"foglio":true,"titolo":"Castello Orsini"}
+OK   [iphone-390x844] campanella apre il centro notifiche; demo separate ed etichettate — {"vista":true,"reali":1,"demo":4,"etichetteDemo":4,"permesso":"Su iPhone le notifiche partono dall'app sulla HomeSafari non consente notifiche alle pagine aperte nel browser. Per rice"}
+OK   [iphone-390x844] permesso notifiche: su iPhone in Safari spiega l'aggiunta alla Home, nessuna richiesta automatica — Su iPhone le notifiche partono dall'app sulla HomeSafari non consente notifiche alle pagine aperte nel browser. Per rice
+OK   [iphone-390x844] badge coerente: -1 dopo la lettura, preferenze filtrano, «Segna tutte come lette» lo azzera — {"badgeIniziale":5,"dopoLettura":4,"demoCoupon":0,"badgeSenzaCoupon":3,"finale":0,"badgeBarra":true}
+OK   [iphone-390x844] calendario reale segnalato in archivio, schede consultabili — {"avviso":true,"righe":24}
+OK   [iphone-390x844] data di prova 24/7/2026: eventi della settimana, evento salvato con promemoria — {"periodo":"settimana","righe":5,"promemoria":"true","link":"https://myavezzano.vercel.app/eventi/ulisse-donne.html","salvati":1}
+OK   [iphone-390x844] manifest con scope/start_url/id limitati alla v3; noindex e nessun canonical — {"scope":"/anteprima-design-v3/","start":"/anteprima-design-v3/","id":"/anteprima-design-v3/","display":"standalone","icone":["192x192 any","512x512 any","192x192 maskable","512x512 maskable"],"apple":true,"robots":"noindex, nofollow, noarchive","canonical":false,"viewport":"width=device-width, initial-scale=1, viewport-fit=cover"}
+OK   [iphone-390x844] service worker registrato solo con scope /anteprima-design-v3/ e cache con prefisso v3 — {"supportato":true,"scope":"http://127.0.0.1:4310/anteprima-design-v3/","tutte":["http://127.0.0.1:4310/anteprima-design-v3/"],"cache":["myavezzano-anteprima-v3-v3-2026-12-18-1"]}
+OK   [iphone-390x844] nessun errore in console
+OK   [iphone-390x844] nessuna richiesta verso altri domini
+OK   [iphone-393x852] nessun overflow orizzontale in 5 viste (in alto e dopo lo scroll)
+OK   [iphone-393x852] barra in basso agganciata al bordo e voci >= 44 px
+OK   [iphone-393x852] target touch >= 44 px
+OK   [iphone-393x852] campi di testo >= 16 px (niente zoom di Safari)
+OK   [iphone-393x852] prima schermata: paese, ricerca, campanella con badge, azioni rapide (coupon/attività/eventi), coupon, attività — {"paese":true,"ricerca":true,"campanella":true,"badge":true,"azioniRapide":true,"coupon":true,"attivita":true}
+OK   [iphone-393x852] nessun errore in console
+OK   [iphone-393x852] nessuna richiesta verso altri domini
+OK   [iphone-430x932] nessun overflow orizzontale in 5 viste (in alto e dopo lo scroll)
+OK   [iphone-430x932] barra in basso agganciata al bordo e voci >= 44 px
+OK   [iphone-430x932] target touch >= 44 px
+OK   [iphone-430x932] campi di testo >= 16 px (niente zoom di Safari)
+OK   [iphone-430x932] prima schermata: paese, ricerca, campanella con badge, azioni rapide (coupon/attività/eventi), coupon, attività — {"paese":true,"ricerca":true,"campanella":true,"badge":true,"azioniRapide":true,"coupon":true,"attivita":true}
+OK   [iphone-430x932] nessun errore in console
+OK   [iphone-430x932] nessuna richiesta verso altri domini
+OK   [android-360x780] nessun overflow orizzontale in 5 viste (in alto e dopo lo scroll)
+OK   [android-360x780] barra in basso agganciata al bordo e voci >= 44 px
+OK   [android-360x780] target touch >= 44 px
+OK   [android-360x780] campi di testo >= 16 px (niente zoom di Safari)
+OK   [android-360x780] prima schermata: paese, ricerca, campanella con badge, azioni rapide (coupon/attività/eventi), coupon, attività — {"paese":true,"ricerca":true,"campanella":true,"badge":true,"azioniRapide":true,"coupon":true,"attivita":true}
+OK   [android-360x780] nessun errore in console
+OK   [android-360x780] nessuna richiesta verso altri domini
+OK   [iphone-orizzontale-844x390] nessun overflow orizzontale in 5 viste (in alto e dopo lo scroll)
+OK   [iphone-orizzontale-844x390] barra in basso agganciata al bordo e voci >= 44 px
+OK   [iphone-orizzontale-844x390] target touch >= 44 px
+OK   [iphone-orizzontale-844x390] campi di testo >= 16 px (niente zoom di Safari)
+OK   [iphone-orizzontale-844x390] prima schermata in orizzontale: paese, ricerca, campanella con badge (il resto a uno scroll) — {"paese":true,"ricerca":true,"campanella":true,"badge":true,"azioniRapide":false,"coupon":false,"attivita":false}
+OK   [iphone-orizzontale-844x390] nessun errore in console
+OK   [iphone-orizzontale-844x390] nessuna richiesta verso altri domini
+OK   [iphone-393x852-standalone] standalone rilevato (home)
+OK   [iphone-393x852-standalone] standalone rilevato (attivita)
+OK   [iphone-393x852-standalone] standalone rilevato (coupon)
+OK   [iphone-393x852-standalone] standalone rilevato (eventi)
+OK   [iphone-393x852-standalone] standalone rilevato (notifiche)
+OK   [iphone-393x852-standalone] nessun overflow orizzontale in 5 viste (in alto e dopo lo scroll)
+OK   [iphone-393x852-standalone] barra in basso agganciata al bordo e voci >= 44 px
+OK   [iphone-393x852-standalone] target touch >= 44 px
+OK   [iphone-393x852-standalone] campi di testo >= 16 px (niente zoom di Safari)
+OK   [iphone-393x852-standalone] prima schermata: paese, ricerca, campanella con badge, azioni rapide (coupon/attività/eventi), coupon, attività — {"paese":true,"ricerca":true,"campanella":true,"badge":true,"azioniRapide":true,"coupon":true,"attivita":true}
+OK   [iphone-393x852-standalone] nessun errore in console
+OK   [iphone-393x852-standalone] nessuna richiesta verso altri domini
+OK   [desktop-1440x900] nessun overflow orizzontale in 5 viste
+OK   [desktop-1440x900] nessun errore in console
+OK   [desktop-1024x768] nessun overflow orizzontale in 5 viste
+OK   [desktop-1024x768] nessun errore in console
+OK   [riflusso-320x568] nessun overflow orizzontale in 5 viste
+OK   [riflusso-320x568] nessun errore in console
+OK   [zoom200-iphone-390] nessun overflow orizzontale in 5 viste
+OK   [zoom200-iphone-390] nessun errore in console
+OK   [testo200-iphone-390] nessun overflow orizzontale in 5 viste
+OK   [testo200-iphone-390] nessun errore in console
+OK   [chromium] la v3 è controllata dal proprio service worker — http://127.0.0.1:4310/anteprima-design-v3/sw.js
+OK   [chromium] la home del sito (fuori scope) non è controllata dal worker della v3 — null
+OK   [chromium] l'anteprima v2 non è controllata dal worker della v3 — null
+OK   [chromium] offline: app e dati si aprono dalla cache, avviso offline visibile — {"titolo":"MyAvezzano · anteprima di design v3","avviso":true,"attivita":3}
+
+80/80 controlli superati
