@@ -1,0 +1,135 @@
+[
+ {
+  "nome": "Aielli",
+  "wikidata": "Q47074",
+  "lat": 42.08146,
+  "lng": 13.59113,
+  "quota_m": 1021
+ },
+ {
+  "nome": "Alba Fucens",
+  "wikidata": "Q944515",
+  "lat": 42.07906,
+  "lng": 13.411468,
+  "quota_m": null
+ },
+ {
+  "nome": "Avezzano",
+  "wikidata": "Q47125",
+  "lat": 42.030975,
+  "lng": 13.426372,
+  "quota_m": 695
+ },
+ {
+  "nome": "Bisegna",
+  "wikidata": "Q49885",
+  "lat": 41.922222,
+  "lng": 13.758611,
+  "quota_m": 1210
+ },
+ {
+  "nome": "Borgorose",
+  "wikidata": "Q223473",
+  "lat": 42.2,
+  "lng": 13.233333,
+  "quota_m": 732
+ },
+ {
+  "nome": "Carsoli",
+  "wikidata": "Q50070",
+  "lat": 42.09882,
+  "lng": 13.08856,
+  "quota_m": 616
+ },
+ {
+  "nome": "Castellafiume",
+  "wikidata": "Q50074",
+  "lat": 41.99,
+  "lng": 13.335278,
+  "quota_m": 840
+ },
+ {
+  "nome": "Celano",
+  "wikidata": "Q50079",
+  "lat": 42.084306,
+  "lng": 13.54775,
+  "quota_m": 840
+ },
+ {
+  "nome": "Gioia dei Marsi",
+  "wikidata": "Q50096",
+  "lat": 41.958889,
+  "lng": 13.690833,
+  "quota_m": 725
+ },
+ {
+  "nome": "Lecce nei Marsi",
+  "wikidata": "Q50100",
+  "lat": 41.934722,
+  "lng": 13.687778,
+  "quota_m": 740
+ },
+ {
+  "nome": "Luco dei Marsi",
+  "wikidata": "Q50103",
+  "lat": 41.961311,
+  "lng": 13.468508,
+  "quota_m": 680
+ },
+ {
+  "nome": "Ortona dei Marsi",
+  "wikidata": "Q50116",
+  "lat": 41.998333,
+  "lng": 13.728889,
+  "quota_m": 1003
+ },
+ {
+  "nome": "Ortucchio",
+  "wikidata": "Q50117",
+  "lat": 41.956111,
+  "lng": 13.646667,
+  "quota_m": 680
+ },
+ {
+  "nome": "Pescasseroli",
+  "wikidata": "Q50121",
+  "lat": 41.805,
+  "lng": 13.789722,
+  "quota_m": 1167
+ },
+ {
+  "nome": "Pescina",
+  "wikidata": "Q50122",
+  "lat": 42.026389,
+  "lng": 13.658889,
+  "quota_m": 735
+ },
+ {
+  "nome": "San Benedetto dei Marsi",
+  "wikidata": "Q50139",
+  "lat": 42.0076,
+  "lng": 13.62381,
+  "quota_m": 678
+ },
+ {
+  "nome": "Scurcola Marsicana",
+  "wikidata": "Q50155",
+  "lat": 42.064167,
+  "lng": 13.34,
+  "quota_m": 700
+ },
+ {
+  "nome": "Tagliacozzo",
+  "wikidata": "Q50159",
+  "lat": 42.069444,
+  "lng": 13.254722,
+  "quota_m": 741
+ },
+ {
+  "nome": "Trasacco",
+  "wikidata": "Q50165",
+  "lat": 41.957778,
+  "lng": 13.535278,
+  "quota_m": 685
+ }
+]

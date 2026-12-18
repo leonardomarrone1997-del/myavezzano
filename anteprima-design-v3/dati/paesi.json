@@ -1,0 +1,207 @@
+{
+  "nota": "Paesi coperti dal sito live (app.js › coverageTowns) con le coordinate dei centri usate dal live (townCoordinates). Q-id da Wikidata, verificati per la v2.",
+  "fonte": "app.js",
+  "generato": "2026-12-18",
+  "paesi": [
+    {
+      "id": "avezzano",
+      "nome": "Avezzano",
+      "lat": 42.0326,
+      "lng": 13.4256,
+      "km_da_avezzano": 0,
+      "wikidata": "Q47125",
+      "nota": null,
+      "foto": "avezzano-piazza"
+    },
+    {
+      "id": "alba-fucens",
+      "nome": "Alba Fucens",
+      "lat": 42.0784,
+      "lng": 13.4111,
+      "km_da_avezzano": 5.2,
+      "wikidata": "Q944515",
+      "nota": "Frazione di Massa d'Albe: nel repo è trattata come località a sé",
+      "foto": null
+    },
+    {
+      "id": "scurcola-marsicana",
+      "nome": "Scurcola Marsicana",
+      "lat": 42.0634,
+      "lng": 13.3408,
+      "km_da_avezzano": 7.8,
+      "wikidata": "Q50155",
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "magliano-de-marsi",
+      "nome": "Magliano de' Marsi",
+      "lat": 42.0917,
+      "lng": 13.3647,
+      "km_da_avezzano": 8.3,
+      "wikidata": null,
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "luco-dei-marsi",
+      "nome": "Luco dei Marsi",
+      "lat": 41.9597,
+      "lng": 13.4737,
+      "km_da_avezzano": 9,
+      "wikidata": "Q50103",
+      "nota": null,
+      "foto": "luco-dei-marsi"
+    },
+    {
+      "id": "castellafiume",
+      "nome": "Castellafiume",
+      "lat": 41.9895,
+      "lng": 13.334,
+      "km_da_avezzano": 9,
+      "wikidata": "Q50074",
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "celano",
+      "nome": "Celano",
+      "lat": 42.0837,
+      "lng": 13.5481,
+      "km_da_avezzano": 11.6,
+      "wikidata": "Q50079",
+      "nota": null,
+      "foto": "celano"
+    },
+    {
+      "id": "trasacco",
+      "nome": "Trasacco",
+      "lat": 41.9578,
+      "lng": 13.5325,
+      "km_da_avezzano": 12.1,
+      "wikidata": "Q50165",
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "tagliacozzo",
+      "nome": "Tagliacozzo",
+      "lat": 42.0691,
+      "lng": 13.2558,
+      "km_da_avezzano": 14.6,
+      "wikidata": "Q50159",
+      "nota": null,
+      "foto": "tagliacozzo"
+    },
+    {
+      "id": "aielli",
+      "nome": "Aielli",
+      "lat": 42.0804,
+      "lng": 13.5905,
+      "km_da_avezzano": 14.6,
+      "wikidata": "Q47074",
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "san-benedetto-dei-marsi",
+      "nome": "San Benedetto dei Marsi",
+      "lat": 42.0081,
+      "lng": 13.6239,
+      "km_da_avezzano": 16.6,
+      "wikidata": "Q50139",
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "pescina",
+      "nome": "Pescina",
+      "lat": 42.0263,
+      "lng": 13.6568,
+      "km_da_avezzano": 19.1,
+      "wikidata": "Q50122",
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "ortucchio",
+      "nome": "Ortucchio",
+      "lat": 41.9553,
+      "lng": 13.6468,
+      "km_da_avezzano": 20.2,
+      "wikidata": "Q50117",
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "gioia-dei-marsi",
+      "nome": "Gioia dei Marsi",
+      "lat": 41.9569,
+      "lng": 13.6904,
+      "km_da_avezzano": 23.4,
+      "wikidata": "Q50096",
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "borgorose",
+      "nome": "Borgorose",
+      "lat": 42.1906,
+      "lng": 13.2347,
+      "km_da_avezzano": 23.6,
+      "wikidata": "Q223473",
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "lecce-nei-marsi",
+      "nome": "Lecce nei Marsi",
+      "lat": 41.9322,
+      "lng": 13.6844,
+      "km_da_avezzano": 24.1,
+      "wikidata": "Q50100",
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "ortona-dei-marsi",
+      "nome": "Ortona dei Marsi",
+      "lat": 41.9981,
+      "lng": 13.7295,
+      "km_da_avezzano": 25.4,
+      "wikidata": "Q50116",
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "carsoli",
+      "nome": "Carsoli",
+      "lat": 42.0991,
+      "lng": 13.0881,
+      "km_da_avezzano": 28.8,
+      "wikidata": "Q50070",
+      "nota": null,
+      "foto": "carsoli"
+    },
+    {
+      "id": "bisegna",
+      "nome": "Bisegna",
+      "lat": 41.9218,
+      "lng": 13.7556,
+      "km_da_avezzano": 29.9,
+      "wikidata": "Q49885",
+      "nota": null,
+      "foto": null
+    },
+    {
+      "id": "pescasseroli",
+      "nome": "Pescasseroli",
+      "lat": 41.8087,
+      "lng": 13.7897,
+      "km_da_avezzano": 39.1,
+      "wikidata": "Q50121",
+      "nota": null,
+      "foto": null
+    }
+  ]
+}

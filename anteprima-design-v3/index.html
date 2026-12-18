@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <!--
+    ANTEPRIMA DI DESIGN v3 "MyAvezzano, l'app quotidiana della Marsica" — NON È IL SITO LIVE.
+    Cartella isolata: non è copiata nel build di produzione (scripts/build-static.mjs) e non è collegata dal sito.
+    Dati reali: dati/attivita.json, dati/eventi.json, dati/paesi.json (generati da tools/sync-dati.mjs).
+    Dati dimostrativi, etichettati nell'interfaccia: dati/demo-coupon.json, dati/demo-notifiche.json.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MyAvezzano · anteprima di design v3</title>
+  <meta name="description" content="Bozza di design non pubblicata per MyAvezzano: attività, coupon, eventi e notifiche di Avezzano e della Marsica.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="googlebot" content="noindex, nofollow">
+  <meta name="theme-color" content="#1C2226">
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="MyAvezzano v3">
+  <meta property="og:title" content="MyAvezzano · anteprima di design v3">
+  <meta property="og:description" content="Bozza di design non pubblicata. Non è il sito live di MyAvezzano.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone/segno.svg" type="image/svg+xml">
+  <link rel="icon" href="icone/icona-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="icone/apple-touch-icon.png">
+  <link rel="preload" href="fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fraunces-latin-opsz.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="v3.css">
+  <script src="v3.js" defer></script>
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <p class="avviso-rete" data-offline hidden role="status">Sei offline: vedi i dati salvati sul dispositivo.</p>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arco" viewBox="0 0 24 24"><path d="M4.5 20.5V11a7.5 7.5 0 0 1 15 0v9.5M9 20.5v-5.2a3 3 0 0 1 6 0v5.2M3 20.5h18" /></symbol>
+    <symbol id="i-bottega" viewBox="0 0 24 24"><path d="M4 9.5V20h16V9.5M3 5.5h18l-1.2 4a2.6 2.6 0 0 1-5 0 2.6 2.6 0 0 1-5 0 2.6 2.6 0 0 1-5 0z" /><path d="M9.5 20v-5h5v5" /></symbol>
+    <symbol id="i-biglietto" viewBox="0 0 24 24"><path d="M3.5 7h17v3a2 2 0 0 0 0 4v3h-17v-3a2 2 0 0 0 0-4z" /><path d="M14.5 7.5v9" stroke-dasharray="1.6 1.8" /></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2" /><path d="M3.5 10h17M8 3v4M16 3v4" /></symbol>
+    <symbol id="i-campana" viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z" /><path d="M10 20.5a2 2 0 0 0 4 0" /></symbol>
+    <symbol id="i-cerca" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" /><path d="m15 15 5 5" /></symbol>
+    <symbol id="i-chiudi" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></symbol>
+    <symbol id="i-giu" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5" /></symbol>
+    <symbol id="i-indietro" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6" /></symbol>
+    <symbol id="i-avanti" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6" /></symbol>
+    <symbol id="i-cuore" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z" /></symbol>
+    <symbol id="i-segnalibro" viewBox="0 0 24 24"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z" /></symbol>
+    <symbol id="i-telefono" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.3a10 10 0 0 0 6.2 6.2l1.3-2 4 1.5v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z" /></symbol>
+    <symbol id="i-rotta" viewBox="0 0 24 24"><path d="M4 11.5 20 4l-7.5 16-2-6.5z" /></symbol>
+    <symbol id="i-esterno" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10" /></symbol>
+    <symbol id="i-posizione" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z" /><circle cx="12" cy="10" r="2.3" /></symbol>
+    <symbol id="i-filtri" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></symbol>
+    <symbol id="i-spunta" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" /></symbol>
+    <symbol id="i-orologio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></symbol>
+    <symbol id="i-anelli" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5.5" /><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" /></symbol>
+    <symbol id="i-ingranaggio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M12 3.5v2.2M12 18.3v2.2M20.5 12h-2.2M5.7 12H3.5M18 6l-1.6 1.6M7.6 16.4 6 18M18 18l-1.6-1.6M7.6 7.6 6 6" /></symbol>
+    <symbol id="i-segno" viewBox="0 0 64 64"><circle cx="32" cy="32" r="24" fill="none" stroke="#F4F1EA" stroke-width="4" /><circle cx="32" cy="32" r="17" fill="none" stroke="#C89B5A" stroke-width="4" /><circle cx="32" cy="32" r="10.5" fill="none" stroke="#5FA3AF" stroke-width="4" /><circle cx="32" cy="32" r="4.6" fill="#B84A2B" /></symbol>
+  </svg>
+
+  <div class="app">
+    <main id="contenuto" tabindex="-1">
+
+      <!-- ============================== HOME ============================== -->
+      <section class="vista vista--home" id="vista-home" data-vista="home" aria-labelledby="titolo-home">
+        <header class="testata" data-testata>
+          <div class="testata__foto" data-foto-testata aria-hidden="true">
+            <picture>
+              <source type="image/avif" srcset="foto/avezzano-piazza-testata-640.avif 640w, foto/avezzano-piazza-testata-960.avif 960w, foto/avezzano-piazza-testata-1280.avif 1280w" sizes="(min-width: 600px) 560px, 100vw">
+              <source type="image/webp" srcset="foto/avezzano-piazza-testata-640.webp 640w, foto/avezzano-piazza-testata-960.webp 960w, foto/avezzano-piazza-testata-1280.webp 1280w" sizes="(min-width: 600px) 560px, 100vw">
+              <img src="foto/avezzano-piazza-testata-640.jpg" srcset="foto/avezzano-piazza-testata-640.jpg 640w, foto/avezzano-piazza-testata-960.jpg 960w, foto/avezzano-piazza-testata-1280.jpg 1280w" sizes="(min-width: 600px) 560px, 100vw" width="640" height="427" alt="" fetchpriority="high" decoding="async">
+            </picture>
+          </div>
+          <div class="testata__barra">
+            <a class="marchio" href="#home" aria-label="MyAvezzano, anteprima v3: torna alla Home">
+              <svg class="marchio__segno" aria-hidden="true"><use href="#i-segno" /></svg>
+              <span class="marchio__nome">MyAvezzano</span>
+              <span class="marchio__anteprima">anteprima</span>
+            </a>
+            <a class="campanella" href="#notifiche" data-campanella aria-label="Notifiche">
+              <svg aria-hidden="true"><use href="#i-campana" /></svg>
+              <span class="badge" data-badge hidden></span>
+            </a>
+          </div>
+          <button class="paese-pill" type="button" data-apri-paesi aria-haspopup="dialog">
+            <svg aria-hidden="true"><use href="#i-posizione" /></svg>
+            <span data-paese-nome>Avezzano</span>
+            <svg class="paese-pill__freccia" aria-hidden="true"><use href="#i-giu" /></svg>
+            <span class="visualmente-nascosto">: cambia paese</span>
+          </button>
+        </header>
+
+        <div class="home__apertura">
+          <h1 class="saluto" id="titolo-home">Cosa cerchi oggi <span data-paese-prep>ad Avezzano</span>?</h1>
+          <button class="ricerca-campo ricerca-campo--finto" type="button" data-apri-cerca aria-haspopup="dialog">
+            <svg aria-hidden="true"><use href="#i-cerca" /></svg>
+            <span>Attività, coupon, eventi</span>
+          </button>
+          <nav class="corsia corsia--categorie" aria-label="Azioni rapide e categorie" data-categorie-home></nav>
+        </div>
+
+        <section class="blocco" aria-labelledby="t-home-coupon">
+          <div class="blocco__testa">
+            <h2 id="t-home-coupon">Coupon per te <span class="etichetta-demo">Esempi</span></h2>
+            <a class="blocco__tutti" href="#coupon">Tutti</a>
+          </div>
+          <div class="carosello" data-home-coupon role="list"></div>
+        </section>
+
+        <section class="blocco" aria-labelledby="t-home-attivita">
+          <div class="blocco__testa">
+            <h2 id="t-home-attivita" data-titolo-home-attivita>Attività ad Avezzano</h2>
+            <a class="blocco__tutti" href="#attivita">Tutte</a>
+          </div>
+          <p class="nota-blocco">Orari d'apertura non ancora collegati.</p>
+          <ul class="elenco" data-home-attivita></ul>
+        </section>
+
+        <section class="blocco" aria-labelledby="t-home-eventi">
+          <div class="blocco__testa">
+            <h2 id="t-home-eventi">Eventi oggi e nel weekend</h2>
+            <a class="blocco__tutti" href="#eventi">Calendario</a>
+          </div>
+          <div data-home-eventi></div>
+        </section>
+
+        <section class="blocco" aria-labelledby="t-home-paesi">
+          <div class="blocco__testa">
+            <h2 id="t-home-paesi">Paesi della Marsica</h2>
+          </div>
+          <div class="corsia corsia--paesi" data-home-paesi role="list"></div>
+        </section>
+
+        <section class="blocco" aria-labelledby="t-home-notifiche">
+          <div class="blocco__testa">
+            <h2 id="t-home-notifiche">Ultime notifiche</h2>
+            <a class="blocco__tutti" href="#notifiche">Tutte</a>
+          </div>
+          <ul class="elenco elenco--notifiche" data-home-notifiche></ul>
+        </section>
+
+        <footer class="piede">
+          <p>Anteprima di design v3: non è il sito live di MyAvezzano.</p>
+          <p class="piede__link">
+            <button type="button" class="link-pulsante" data-apri-impostazioni>Impostazioni anteprima</button>
+          </p>
+        </footer>
+      </section>
+
+      <!-- ============================== ATTIVITÀ ============================== -->
+      <section class="vista" id="vista-attivita" data-vista="attivita" aria-labelledby="titolo-attivita" hidden>
+        <header class="banda" data-banda aria-hidden="true"></header>
+        <div class="sezione-testa">
+          <h1 id="titolo-attivita" tabindex="-1">Attività</h1>
+          <button class="paese-pill paese-pill--chiaro" type="button" data-apri-paesi aria-haspopup="dialog">
+            <svg aria-hidden="true"><use href="#i-posizione" /></svg>
+            <span data-paese-nome>Avezzano</span>
+            <svg class="paese-pill__freccia" aria-hidden="true"><use href="#i-giu" /></svg>
+            <span class="visualmente-nascosto">: cambia paese</span>
+          </button>
+        </div>
+        <div class="strumenti">
+          <label class="ricerca-campo">
+            <svg aria-hidden="true"><use href="#i-cerca" /></svg>
+            <span class="visualmente-nascosto">Cerca tra le attività</span>
+            <input type="search" placeholder="Nome, via o categoria" autocomplete="off" enterkeyhint="search" data-cerca-sezione="attivita">
+          </label>
+          <div class="corsia corsia--paesi-chip" data-chip-paesi="attivita" role="group" aria-label="Paese"></div>
+          <div class="riga-filtri">
+            <div class="corsia" data-chip-categorie="attivita" role="group" aria-label="Categoria"></div>
+            <button class="filtri-tasto" type="button" data-apri-filtri="attivita" aria-haspopup="dialog">
+              <svg aria-hidden="true"><use href="#i-filtri" /></svg>
+              <span>Ordina</span>
+            </button>
+          </div>
+        </div>
+        <p class="riassunto" data-riassunto="attivita" role="status"></p>
+        <ul class="elenco elenco--pieno" data-elenco="attivita"></ul>
+      </section>
+
+      <!-- ============================== COUPON ============================== -->
+      <section class="vista" id="vista-coupon" data-vista="coupon" aria-labelledby="titolo-coupon" hidden>
+        <header class="banda" data-banda aria-hidden="true"></header>
+        <div class="sezione-testa">
+          <h1 id="titolo-coupon" tabindex="-1">Coupon</h1>
+          <button class="paese-pill paese-pill--chiaro" type="button" data-apri-paesi aria-haspopup="dialog">
+            <svg aria-hidden="true"><use href="#i-posizione" /></svg>
+            <span data-paese-nome>Avezzano</span>
+            <svg class="paese-pill__freccia" aria-hidden="true"><use href="#i-giu" /></svg>
+            <span class="visualmente-nascosto">: cambia paese</span>
+          </button>
+        </div>
+        <p class="avviso-demo"><span class="etichetta-demo">Esempi</span> Nessun coupon reale è ancora collegato. Questi ticket mostrano come funzioneranno: esercenti, sconti e codici sono dimostrativi.</p>
+        <div class="strumenti">
+          <label class="ricerca-campo">
+            <svg aria-hidden="true"><use href="#i-cerca" /></svg>
+            <span class="visualmente-nascosto">Cerca tra i coupon</span>
+            <input type="search" placeholder="Cerca un coupon" autocomplete="off" enterkeyhint="search" data-cerca-sezione="coupon">
+          </label>
+          <div class="segmenti" role="tablist" aria-label="Stato dei coupon" data-segmenti="coupon">
+            <button type="button" role="tab" data-stato="validi" aria-selected="true">Validi <span data-conta-stato="validi"></span></button>
+            <button type="button" role="tab" data-stato="salvati" aria-selected="false">Salvati <span data-conta-stato="salvati"></span></button>
+            <button type="button" role="tab" data-stato="usati" aria-selected="false">Usati <span data-conta-stato="usati"></span></button>
+            <button type="button" role="tab" data-stato="scaduti" aria-selected="false">Scaduti <span data-conta-stato="scaduti"></span></button>
+          </div>
+          <div class="corsia corsia--paesi-chip" data-chip-paesi="coupon" role="group" aria-label="Paese"></div>
+          <div class="corsia" data-chip-categorie="coupon" role="group" aria-label="Categoria"></div>
+        </div>
+        <p class="riassunto" data-riassunto="coupon" role="status"></p>
+        <div class="pila-ticket" data-elenco="coupon" role="list"></div>
+      </section>
+
+      <!-- ============================== EVENTI ============================== -->
+      <section class="vista" id="vista-eventi" data-vista="eventi" aria-labelledby="titolo-eventi" hidden>
+        <header class="banda" data-banda aria-hidden="true"></header>
+        <div class="sezione-testa">
+          <h1 id="titolo-eventi" tabindex="-1">Eventi</h1>
+          <button class="paese-pill paese-pill--chiaro" type="button" data-apri-paesi aria-haspopup="dialog">
+            <svg aria-hidden="true"><use href="#i-posizione" /></svg>
+            <span data-paese-nome>Avezzano</span>
+            <svg class="paese-pill__freccia" aria-hidden="true"><use href="#i-giu" /></svg>
+            <span class="visualmente-nascosto">: cambia paese</span>
+          </button>
+        </div>
+        <div data-stato-calendario></div>
+        <div class="strumenti">
+          <label class="ricerca-campo">
+            <svg aria-hidden="true"><use href="#i-cerca" /></svg>
+            <span class="visualmente-nascosto">Cerca tra gli eventi</span>
+            <input type="search" placeholder="Titolo, luogo o categoria" autocomplete="off" enterkeyhint="search" data-cerca-sezione="eventi">
+          </label>
+          <div class="segmenti" role="tablist" aria-label="Periodo" data-segmenti="eventi">
+            <button type="button" role="tab" data-periodo="oggi" aria-selected="false">Oggi</button>
+            <button type="button" role="tab" data-periodo="settimana" aria-selected="false">7 giorni</button>
+            <button type="button" role="tab" data-periodo="calendario" aria-selected="true">Calendario</button>
+            <button type="button" role="tab" data-periodo="salvati" aria-selected="false">Salvati</button>
+          </div>
+          <div class="corsia corsia--paesi-chip" data-chip-paesi="eventi" role="group" aria-label="Paese"></div>
+          <div class="corsia" data-chip-categorie="eventi" role="group" aria-label="Categoria"></div>
+        </div>
+        <p class="riassunto" data-riassunto="eventi" role="status"></p>
+        <div data-elenco="eventi"></div>
+      </section>
+
+      <!-- ============================== NOTIFICHE ============================== -->
+      <section class="vista" id="vista-notifiche" data-vista="notifiche" aria-labelledby="titolo-notifiche" hidden>
+        <header class="banda" data-banda aria-hidden="true"></header>
+        <div class="sezione-testa">
+          <h1 id="titolo-notifiche" tabindex="-1">Notifiche</h1>
+          <button class="link-pulsante" type="button" data-segna-lette>Segna tutte come lette</button>
+        </div>
+        <div class="strumenti">
+          <div class="corsia" role="group" aria-label="Categoria di notifiche" data-chip-notifiche>
+            <button type="button" class="chip" data-cat-notifica="tutte" aria-pressed="true">Tutte</button>
+            <button type="button" class="chip" data-cat-notifica="coupon" aria-pressed="false">Coupon</button>
+            <button type="button" class="chip" data-cat-notifica="eventi" aria-pressed="false">Eventi</button>
+            <button type="button" class="chip" data-cat-notifica="attivita" aria-pressed="false">Attività</button>
+          </div>
+        </div>
+        <section class="blocco blocco--stretto" aria-labelledby="t-notifiche-reali">
+          <div class="blocco__testa">
+            <h2 id="t-notifiche-reali">Dal calendario e dalle tue scelte</h2>
+          </div>
+          <p class="nota-blocco">Calcolate su questo dispositivo dai dati reali di MyAvezzano.</p>
+          <ul class="elenco elenco--notifiche" data-notifiche="reali"></ul>
+        </section>
+        <section class="blocco blocco--stretto blocco--demo" aria-labelledby="t-notifiche-demo">
+          <div class="blocco__testa">
+            <h2 id="t-notifiche-demo">Demo anteprima</h2>
+          </div>
+          <p class="nota-blocco">Esempi di come arriveranno gli avvisi di coupon e attività. Non c'è ancora un server di notifiche.</p>
+          <ul class="elenco elenco--notifiche" data-notifiche="demo"></ul>
+        </section>
+        <section class="blocco blocco--stretto" aria-labelledby="t-preferenze">
+          <div class="blocco__testa">
+            <h2 id="t-preferenze">Preferenze</h2>
+          </div>
+          <div class="permesso" data-permesso></div>
+          <fieldset class="interruttori">
+            <legend>Cosa vuoi ricevere</legend>
+            <div data-pref-categorie></div>
+          </fieldset>
+          <fieldset class="interruttori">
+            <legend>Da quali paesi</legend>
+            <div data-pref-paesi></div>
+          </fieldset>
+        </section>
+      </section>
+    </main>
+
+    <nav class="schede" aria-label="Sezioni dell'app">
+      <a class="schede__voce" href="#home" data-scheda="home">
+        <svg aria-hidden="true"><use href="#i-arco" /></svg><span>Home</span>
+      </a>
+      <a class="schede__voce" href="#attivita" data-scheda="attivita">
+        <svg aria-hidden="true"><use href="#i-bottega" /></svg><span>Attività</span>
+      </a>
+      <a class="schede__voce" href="#coupon" data-scheda="coupon">
+        <svg aria-hidden="true"><use href="#i-biglietto" /></svg><span>Coupon</span>
+      </a>
+      <a class="schede__voce" href="#eventi" data-scheda="eventi">
+        <svg aria-hidden="true"><use href="#i-calendario" /></svg><span>Eventi</span>
+      </a>
+      <a class="schede__voce" href="#notifiche" data-scheda="notifiche">
+        <span class="schede__icona"><svg aria-hidden="true"><use href="#i-campana" /></svg><span class="badge" data-badge hidden></span></span><span>Notifiche</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Foglio generico: dettagli, riscatto coupon, scelta del paese, ordinamento, impostazioni -->
+  <dialog class="foglio" id="foglio" aria-labelledby="foglio-titolo">
+    <div class="foglio__testa" data-trascina>
+      <span class="foglio__maniglia" aria-hidden="true"></span>
+      <h2 class="foglio__titolo" id="foglio-titolo" tabindex="-1" autofocus></h2>
+      <button class="tasto-icona" type="button" data-chiudi-foglio aria-label="Chiudi">
+        <svg aria-hidden="true"><use href="#i-chiudi" /></svg>
+      </button>
+    </div>
+    <div class="foglio__corpo" data-foglio-corpo></div>
+  </dialog>
+
+  <!-- Ricerca globale -->
+  <dialog class="foglio foglio--cerca" id="foglio-cerca" aria-labelledby="cerca-titolo">
+    <div class="foglio__testa" data-trascina>
+      <span class="foglio__maniglia" aria-hidden="true"></span>
+      <h2 class="foglio__titolo" id="cerca-titolo">Cerca</h2>
+      <button class="tasto-icona" type="button" data-chiudi-foglio aria-label="Chiudi">
+        <svg aria-hidden="true"><use href="#i-chiudi" /></svg>
+      </button>
+    </div>
+    <div class="foglio__cerca">
+      <label class="ricerca-campo">
+        <svg aria-hidden="true"><use href="#i-cerca" /></svg>
+        <span class="visualmente-nascosto">Cerca attività, coupon ed eventi</span>
+        <input type="search" id="campo-cerca" placeholder="Attività, coupon, eventi" autocomplete="off" enterkeyhint="search">
+      </label>
+      <p class="cerca-ambito" data-cerca-ambito></p>
+    </div>
+    <div class="foglio__corpo" data-cerca-risultati aria-live="polite"></div>
+  </dialog>
+
+  <p class="toast" data-toast role="status" aria-live="polite" hidden></p>
+  <noscript><p class="senza-js">Questa anteprima è un'app: per vederla serve JavaScript attivo.</p></noscript>
+</body>
+</html>

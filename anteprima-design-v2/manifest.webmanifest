@@ -1,0 +1,20 @@
+{
+  "id": "/anteprima-design-v2/",
+  "name": "Un volo sulla Marsica · anteprima MyAvezzano",
+  "short_name": "Volo Marsica",
+  "description": "Anteprima di design v2 di MyAvezzano. Non è il sito pubblicato.",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1C2226",
+  "theme_color": "#1C2226",
+  "categories": ["travel", "news"],
+  "icons": [
+    { "src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icona-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icone/icona-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

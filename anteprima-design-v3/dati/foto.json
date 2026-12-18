@@ -1,0 +1,497 @@
+{
+  "nota": "Generato da tools/prepara-foto.py. Fotografie reali da Wikimedia Commons, copie locali (nessun hotlinking). Nessuna immagine generata con IA.",
+  "foto": [
+    {
+      "id": "avezzano-piazza",
+      "paese": "Avezzano",
+      "luogo": "Piazza Risorgimento e Cattedrale dei Santi Bartolomeo e Giovanni, Avezzano",
+      "titolo": "Cattedrale Avezzano",
+      "autore": "Valemdc77",
+      "data_scatto": "2016-05-06",
+      "licenza": "CC BY-SA 4.0",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Cattedrale_Avezzano.jpg",
+      "originale": {
+        "larghezza": 4896,
+        "altezza": 3192,
+        "sha1": "aec4754daabb4162584d5e27ee0a790c47a12b7e"
+      },
+      "sorgente_scaricata": "miniatura ufficiale 3840x2504 (thumb.wikimedia.org)",
+      "sorgente_px": [
+        3840,
+        2504
+      ],
+      "modifiche": "Ritaglio 3:2 per le intestazioni e 4:5 per le schede (testata 1420x947, scheda 922x1152 px dalla sorgente 3840x2504); ridimensionamento a 640, 960, 1280 e 240, 360 px; compressione AVIF, WebP e JPEG; attribuzione scritta nei metadati EXIF; i ritagli escludono le giostre e il chiosco con manifesti ai lati della piazza.",
+      "varianti": {
+        "testata": {
+          "ritaglio_px": [
+            1420,
+            947
+          ],
+          "file": [
+            {
+              "larghezza": 640,
+              "altezza": 427,
+              "byte": {
+                "avif": 20552,
+                "webp": 28108,
+                "jpg": 38937
+              }
+            },
+            {
+              "larghezza": 960,
+              "altezza": 640,
+              "byte": {
+                "avif": 39979,
+                "webp": 57658,
+                "jpg": 80844
+              }
+            },
+            {
+              "larghezza": 1280,
+              "altezza": 854,
+              "byte": {
+                "avif": 65270,
+                "webp": 91344,
+                "jpg": 133421
+              }
+            }
+          ]
+        },
+        "scheda": {
+          "ritaglio_px": [
+            922,
+            1152
+          ],
+          "file": [
+            {
+              "larghezza": 240,
+              "altezza": 300,
+              "byte": {
+                "avif": 6811,
+                "webp": 8610,
+                "jpg": 12248
+              }
+            },
+            {
+              "larghezza": 360,
+              "altezza": 450,
+              "byte": {
+                "avif": 12691,
+                "webp": 17848,
+                "jpg": 25075
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "marsica-aerea",
+      "paese": null,
+      "luogo": "Avezzano, la piana del Fucino e il Santuario della Madonna di Pietraquaria visti dall'aereo",
+      "titolo": "Avezzano e la Madonna di Pietraquaria foto aerea 6 maggio 2014",
+      "autore": "Giulio Bertolaccini",
+      "data_scatto": "2014-05-06",
+      "licenza": "CC BY-SA 4.0",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Avezzano_e_la_Madonna_di_Pietraquaria_foto_aerea_6_maggio_2014.JPG",
+      "originale": {
+        "larghezza": 1600,
+        "altezza": 1067,
+        "sha1": "1b861827680b2a0fdb99d7cfde1cb628c719ac61"
+      },
+      "sorgente_scaricata": "miniatura ufficiale 1280x854 (thumb.wikimedia.org); originale non scaricato per limite 429",
+      "sorgente_px": [
+        1280,
+        854
+      ],
+      "modifiche": "Ritaglio 3:2 per le intestazioni e 4:5 per le schede (testata 1280x854, scheda 683x854 px dalla sorgente 1280x854); ridimensionamento a 640, 960, 1280 e 240, 360 px; compressione AVIF, WebP e JPEG; attribuzione scritta nei metadati EXIF; usata per la vista “Tutta la Marsica”.",
+      "varianti": {
+        "testata": {
+          "ritaglio_px": [
+            1280,
+            854
+          ],
+          "file": [
+            {
+              "larghezza": 640,
+              "altezza": 427,
+              "byte": {
+                "avif": 41833,
+                "webp": 68706,
+                "jpg": 72974
+              }
+            },
+            {
+              "larghezza": 960,
+              "altezza": 640,
+              "byte": {
+                "avif": 95875,
+                "webp": 158174,
+                "jpg": 166842
+              }
+            },
+            {
+              "larghezza": 1280,
+              "altezza": 854,
+              "byte": {
+                "avif": 172895,
+                "webp": 281948,
+                "jpg": 315060
+              }
+            }
+          ]
+        },
+        "scheda": {
+          "ritaglio_px": [
+            683,
+            854
+          ],
+          "file": [
+            {
+              "larghezza": 240,
+              "altezza": 300,
+              "byte": {
+                "avif": 12136,
+                "webp": 20078,
+                "jpg": 20991
+              }
+            },
+            {
+              "larghezza": 360,
+              "altezza": 450,
+              "byte": {
+                "avif": 27984,
+                "webp": 47738,
+                "jpg": 48731
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tagliacozzo",
+      "paese": "Tagliacozzo",
+      "luogo": "Tagliacozzo vista dalla valle",
+      "titolo": "View Tagliacozzo",
+      "autore": "Marica Massaro",
+      "data_scatto": "2018-04-22",
+      "licenza": "CC BY-SA 4.0",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "pagina": "https://commons.wikimedia.org/wiki/File:View_Tagliacozzo.jpg",
+      "originale": {
+        "larghezza": 3648,
+        "altezza": 2736,
+        "sha1": "b073fe42777c77b78acab6c6d4b9bfa837ef89c9"
+      },
+      "sorgente_scaricata": "miniatura ufficiale 3840x2880 ricampionata dal server da un originale 3648x2736: la risoluzione utile è quella dell'originale",
+      "sorgente_px": [
+        3840,
+        2880
+      ],
+      "modifiche": "Ritaglio 3:2 per le intestazioni e 4:5 per le schede (testata 3072x2048, scheda 1428x1786 px dalla sorgente 3840x2880); ridimensionamento a 640, 960, 1280 e 240, 360 px; compressione AVIF, WebP e JPEG; attribuzione scritta nei metadati EXIF; ritagli centrati sul paese, senza la parte alta delle montagne.",
+      "varianti": {
+        "testata": {
+          "ritaglio_px": [
+            3072,
+            2048
+          ],
+          "file": [
+            {
+              "larghezza": 640,
+              "altezza": 427,
+              "byte": {
+                "avif": 24491,
+                "webp": 31928,
+                "jpg": 44487
+              }
+            },
+            {
+              "larghezza": 960,
+              "altezza": 640,
+              "byte": {
+                "avif": 50333,
+                "webp": 64986,
+                "jpg": 95011
+              }
+            },
+            {
+              "larghezza": 1280,
+              "altezza": 853,
+              "byte": {
+                "avif": 85161,
+                "webp": 109036,
+                "jpg": 163072
+              }
+            }
+          ]
+        },
+        "scheda": {
+          "ritaglio_px": [
+            1428,
+            1786
+          ],
+          "file": [
+            {
+              "larghezza": 240,
+              "altezza": 300,
+              "byte": {
+                "avif": 7439,
+                "webp": 9536,
+                "jpg": 13171
+              }
+            },
+            {
+              "larghezza": 360,
+              "altezza": 450,
+              "byte": {
+                "avif": 14948,
+                "webp": 19664,
+                "jpg": 27502
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "celano",
+      "paese": "Celano",
+      "luogo": "Castello Piccolomini, Celano",
+      "titolo": "Celano - Castello Piccolomini",
+      "autore": "Sdijuno",
+      "data_scatto": "2023-09-18",
+      "licenza": "CC BY-SA 4.0",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Celano_-_Castello_Piccolomini.jpg",
+      "originale": {
+        "larghezza": 1600,
+        "altezza": 900,
+        "sha1": "d0b6973e68db6fd21570d932fca1d9e353a99953"
+      },
+      "sorgente_scaricata": "miniatura ufficiale 1280x720 (thumb.wikimedia.org); originale non scaricato per limite 429",
+      "sorgente_px": [
+        1280,
+        720
+      ],
+      "modifiche": "Ritaglio 3:2 per le intestazioni e 4:5 per le schede (testata 1080x720, scheda 576x720 px dalla sorgente 1280x720); ridimensionamento a 640, 960, 1080 e 240, 360 px; compressione AVIF, WebP e JPEG; attribuzione scritta nei metadati EXIF; ritagli centrati sul castello.",
+      "varianti": {
+        "testata": {
+          "ritaglio_px": [
+            1080,
+            720
+          ],
+          "file": [
+            {
+              "larghezza": 640,
+              "altezza": 427,
+              "byte": {
+                "avif": 50255,
+                "webp": 80174,
+                "jpg": 83428
+              }
+            },
+            {
+              "larghezza": 960,
+              "altezza": 640,
+              "byte": {
+                "avif": 112371,
+                "webp": 184346,
+                "jpg": 189211
+              }
+            },
+            {
+              "larghezza": 1080,
+              "altezza": 720,
+              "byte": {
+                "avif": 145745,
+                "webp": 240370,
+                "jpg": 244717
+              }
+            }
+          ]
+        },
+        "scheda": {
+          "ritaglio_px": [
+            576,
+            720
+          ],
+          "file": [
+            {
+              "larghezza": 240,
+              "altezza": 300,
+              "byte": {
+                "avif": 12018,
+                "webp": 18010,
+                "jpg": 20103
+              }
+            },
+            {
+              "larghezza": 360,
+              "altezza": 450,
+              "byte": {
+                "avif": 27983,
+                "webp": 43330,
+                "jpg": 46805
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "luco-dei-marsi",
+      "paese": "Luco dei Marsi",
+      "luogo": "Chiesa di San Giovanni Battista, Luco dei Marsi",
+      "titolo": "Luco dei Marsi Chiesa San Giovanni Battista 1",
+      "autore": "Claudio Parente",
+      "data_scatto": "2013-05-13",
+      "licenza": "CC BY-SA 4.0",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Luco_dei_Marsi_Chiesa_San_Giovanni_Battista_1.jpg",
+      "originale": {
+        "larghezza": 1000,
+        "altezza": 664,
+        "sha1": "fd048a1255d61d5d1323406fd6991fefc08878c5"
+      },
+      "sorgente_scaricata": "miniatura ufficiale 960x637 (thumb.wikimedia.org); originale 1000x664 non scaricato per limite 429",
+      "sorgente_px": [
+        960,
+        637
+      ],
+      "modifiche": "Ritaglio 3:2 per le intestazioni e 4:5 per le schede (testata 956x637, scheda 510x637 px dalla sorgente 960x637); ridimensionamento a 640, 956 e 240, 360 px; compressione AVIF, WebP e JPEG; attribuzione scritta nei metadati EXIF; è la stessa foto già presente nel repository (assets/towns/luco-san-giovanni.webp), finora senza crediti: verificata pixel per pixel con la miniatura Commons.",
+      "varianti": {
+        "testata": {
+          "ritaglio_px": [
+            956,
+            637
+          ],
+          "file": [
+            {
+              "larghezza": 640,
+              "altezza": 426,
+              "byte": {
+                "avif": 25694,
+                "webp": 37456,
+                "jpg": 50320
+              }
+            },
+            {
+              "larghezza": 956,
+              "altezza": 637,
+              "byte": {
+                "avif": 47981,
+                "webp": 68756,
+                "jpg": 99844
+              }
+            }
+          ]
+        },
+        "scheda": {
+          "ritaglio_px": [
+            510,
+            637
+          ],
+          "file": [
+            {
+              "larghezza": 240,
+              "altezza": 300,
+              "byte": {
+                "avif": 8301,
+                "webp": 10738,
+                "jpg": 14687
+              }
+            },
+            {
+              "larghezza": 360,
+              "altezza": 450,
+              "byte": {
+                "avif": 14915,
+                "webp": 20492,
+                "jpg": 29147
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "carsoli",
+      "paese": "Carsoli",
+      "luogo": "Carsoli e il castello visti dall'autostrada A24",
+      "titolo": "Italien vicino Autostrada 24 04 (RaBoe)",
+      "autore": "Ra Boe",
+      "data_scatto": "2008",
+      "licenza": "CC BY-SA 3.0",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.it",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Italien_vicino_Autostrada_24_04_(RaBoe).jpg",
+      "originale": {
+        "larghezza": 1000,
+        "altezza": 698,
+        "sha1": "2ca2e4ddf86206a4e4d68cb35d0fec410d49bd83"
+      },
+      "sorgente_scaricata": "miniatura ufficiale 960x670 (thumb.wikimedia.org); originale 1000x698 non scaricato per limite 429",
+      "sorgente_px": [
+        960,
+        670
+      ],
+      "modifiche": "Ritaglio 3:2 per le intestazioni e 4:5 per le schede (testata 960x640, scheda 536x670 px dalla sorgente 960x670); ridimensionamento a 640, 960 e 240, 360 px; compressione AVIF, WebP e JPEG; attribuzione scritta nei metadati EXIF; è la stessa foto già presente nel repository (assets/towns/carsoli.webp), finora senza crediti: verificata pixel per pixel con la miniatura Commons.",
+      "varianti": {
+        "testata": {
+          "ritaglio_px": [
+            960,
+            640
+          ],
+          "file": [
+            {
+              "larghezza": 640,
+              "altezza": 427,
+              "byte": {
+                "avif": 22881,
+                "webp": 34288,
+                "jpg": 45443
+              }
+            },
+            {
+              "larghezza": 960,
+              "altezza": 640,
+              "byte": {
+                "avif": 42411,
+                "webp": 60842,
+                "jpg": 91827
+              }
+            }
+          ]
+        },
+        "scheda": {
+          "ritaglio_px": [
+            536,
+            670
+          ],
+          "file": [
+            {
+              "larghezza": 240,
+              "altezza": 300,
+              "byte": {
+                "avif": 7729,
+                "webp": 11246,
+                "jpg": 14503
+              }
+            },
+            {
+              "larghezza": 360,
+              "altezza": 450,
+              "byte": {
+                "avif": 14484,
+                "webp": 22140,
+                "jpg": 29082
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

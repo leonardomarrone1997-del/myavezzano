@@ -1,0 +1,307 @@
+{
+  "marsica-aerea": {
+    "titolo": "Avezzano e la Madonna di Pietraquaria foto aerea 6 maggio 2014",
+    "autore": "Giulio Bertolaccini",
+    "data_scatto": "2014-05-06",
+    "licenza": "CC BY-SA 4.0",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Avezzano_e_la_Madonna_di_Pietraquaria_foto_aerea_6_maggio_2014.JPG",
+    "originale": {
+      "larghezza": 1600,
+      "altezza": 1067,
+      "sha1": "1b861827680b2a0fdb99d7cfde1cb628c719ac61"
+    },
+    "sorgente_scaricata": "miniatura ufficiale 1280x854 (thumb.wikimedia.org); originale non scaricato per limite 429",
+    "sorgente_px": [
+      1280,
+      854
+    ],
+    "modifiche": "ritaglio, ridimensionamento, conversione AVIF/WebP/JPEG, metadati di attribuzione",
+    "varianti": {
+      "1x1": {
+        "ritaglio_px": [
+          854,
+          854
+        ],
+        "file": [
+          {
+            "larghezza": 640,
+            "altezza": 640,
+            "byte": {
+              "avif": 69614,
+              "webp": 117886,
+              "jpg": 121147
+            }
+          },
+          {
+            "larghezza": 854,
+            "altezza": 854,
+            "byte": {
+              "avif": 123148,
+              "webp": 209202,
+              "jpg": 217694
+            }
+          }
+        ]
+      }
+    }
+  },
+  "avezzano-aerea": {
+    "titolo": "Avezzano foto aerea 6 maggio 2014",
+    "autore": "Giulio Bertolaccini",
+    "data_scatto": "2014-05-06",
+    "licenza": "CC BY-SA 4.0",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Avezzano_foto_aerea_6_maggio_2014.JPG",
+    "originale": {
+      "larghezza": 1600,
+      "altezza": 1067,
+      "sha1": "6ddee6e888d355c0e9bb104c1315f648f1e8d584"
+    },
+    "sorgente_scaricata": "miniatura ufficiale 1280x854 (thumb.wikimedia.org); originale non scaricato per limite 429",
+    "sorgente_px": [
+      1280,
+      854
+    ],
+    "modifiche": "ritaglio, ridimensionamento, conversione AVIF/WebP/JPEG, metadati di attribuzione",
+    "varianti": {
+      "1x1": {
+        "ritaglio_px": [
+          854,
+          854
+        ],
+        "file": [
+          {
+            "larghezza": 640,
+            "altezza": 640,
+            "byte": {
+              "avif": 50418,
+              "webp": 83860,
+              "jpg": 96208
+            }
+          },
+          {
+            "larghezza": 854,
+            "altezza": 854,
+            "byte": {
+              "avif": 82175,
+              "webp": 133092,
+              "jpg": 162390
+            }
+          }
+        ]
+      }
+    }
+  },
+  "piazza-cattedrale": {
+    "titolo": "Cattedrale Avezzano",
+    "autore": "Valemdc77",
+    "data_scatto": "2016-05-06",
+    "licenza": "CC BY-SA 4.0",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cattedrale_Avezzano.jpg",
+    "originale": {
+      "larghezza": 4896,
+      "altezza": 3192,
+      "sha1": "aec4754daabb4162584d5e27ee0a790c47a12b7e"
+    },
+    "sorgente_scaricata": "miniatura ufficiale 3840x2504 (thumb.wikimedia.org)",
+    "sorgente_px": [
+      3840,
+      2504
+    ],
+    "modifiche": "ritaglio, ridimensionamento, conversione AVIF/WebP/JPEG, metadati di attribuzione",
+    "varianti": {
+      "verticale": {
+        "ritaglio_px": [
+          1156,
+          2504
+        ],
+        "file": [
+          {
+            "larghezza": 640,
+            "altezza": 1386,
+            "byte": {
+              "avif": 47803,
+              "webp": 66864,
+              "jpg": 100312
+            }
+          },
+          {
+            "larghezza": 828,
+            "altezza": 1794,
+            "byte": {
+              "avif": 76286,
+              "webp": 106468,
+              "jpg": 164537
+            }
+          },
+          {
+            "larghezza": 1156,
+            "altezza": 2504,
+            "byte": {
+              "avif": 135459,
+              "webp": 180426,
+              "jpg": 299510
+            }
+          }
+        ]
+      },
+      "4x5": {
+        "ritaglio_px": [
+          1600,
+          2000
+        ],
+        "file": [
+          {
+            "larghezza": 1080,
+            "altezza": 1350,
+            "byte": {
+              "avif": 96477,
+              "webp": 138134,
+              "jpg": 195151
+            }
+          },
+          {
+            "larghezza": 1600,
+            "altezza": 2000,
+            "byte": {
+              "avif": 186768,
+              "webp": 255376,
+              "jpg": 393819
+            }
+          }
+        ]
+      }
+    }
+  },
+  "tagliacozzo": {
+    "titolo": "View Tagliacozzo",
+    "autore": "Marica Massaro",
+    "data_scatto": "2018-04-22",
+    "licenza": "CC BY-SA 4.0",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:View_Tagliacozzo.jpg",
+    "originale": {
+      "larghezza": 3648,
+      "altezza": 2736,
+      "sha1": "b073fe42777c77b78acab6c6d4b9bfa837ef89c9"
+    },
+    "sorgente_scaricata": "miniatura ufficiale 3840x2880 (thumb.wikimedia.org), ricampionata dal server da un originale 3648x2736: la risoluzione utile è quella dell'originale",
+    "sorgente_px": [
+      3840,
+      2880
+    ],
+    "modifiche": "ritaglio, ridimensionamento, conversione AVIF/WebP/JPEG, metadati di attribuzione",
+    "varianti": {
+      "verticale": {
+        "ritaglio_px": [
+          1329,
+          2880
+        ],
+        "file": [
+          {
+            "larghezza": 640,
+            "altezza": 1387,
+            "byte": {
+              "avif": 59424,
+              "webp": 73812,
+              "jpg": 116300
+            }
+          },
+          {
+            "larghezza": 828,
+            "altezza": 1794,
+            "byte": {
+              "avif": 94715,
+              "webp": 115830,
+              "jpg": 189231
+            }
+          },
+          {
+            "larghezza": 1170,
+            "altezza": 2535,
+            "byte": {
+              "avif": 183462,
+              "webp": 202798,
+              "jpg": 362697
+            }
+          }
+        ]
+      },
+      "4x5": {
+        "ritaglio_px": [
+          2304,
+          2880
+        ],
+        "file": [
+          {
+            "larghezza": 1080,
+            "altezza": 1350,
+            "byte": {
+              "avif": 94634,
+              "webp": 116212,
+              "jpg": 186348
+            }
+          },
+          {
+            "larghezza": 1600,
+            "altezza": 2000,
+            "byte": {
+              "avif": 193352,
+              "webp": 227998,
+              "jpg": 391220
+            }
+          }
+        ]
+      }
+    }
+  },
+  "celano": {
+    "titolo": "Celano - Castello Piccolomini",
+    "autore": "Sdijuno",
+    "data_scatto": "2023-09-18",
+    "licenza": "CC BY-SA 4.0",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Celano_-_Castello_Piccolomini.jpg",
+    "originale": {
+      "larghezza": 1600,
+      "altezza": 900,
+      "sha1": "d0b6973e68db6fd21570d932fca1d9e353a99953"
+    },
+    "sorgente_scaricata": "miniatura ufficiale 1280x720 (thumb.wikimedia.org); originale non scaricato per limite 429",
+    "sorgente_px": [
+      1280,
+      720
+    ],
+    "modifiche": "ritaglio, ridimensionamento, conversione AVIF/WebP/JPEG, metadati di attribuzione",
+    "varianti": {
+      "4x3": {
+        "ritaglio_px": [
+          960,
+          720
+        ],
+        "file": [
+          {
+            "larghezza": 640,
+            "altezza": 480,
+            "byte": {
+              "avif": 54947,
+              "webp": 88384,
+              "jpg": 91851
+            }
+          },
+          {
+            "larghezza": 960,
+            "altezza": 720,
+            "byte": {
+              "avif": 125721,
+              "webp": 204362,
+              "jpg": 211957
+            }
+          }
+        ]
+      }
+    }
+  }
+}

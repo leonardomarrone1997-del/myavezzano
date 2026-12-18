@@ -1,0 +1,67 @@
+{
+  "demo": true,
+  "etichetta": "Demo anteprima",
+  "nota": "NOTIFICHE DIMOSTRATIVE scritte a mano per l'anteprima. Non esiste un backend push: queste voci mostrano solo come apparirebbero le notifiche di coupon e attività. Le notifiche sugli eventi NON sono qui: l'app le calcola sul dispositivo dal calendario reale (dati/eventi.json). Da sostituire con il feed del backend rispettando lo schema.",
+  "schema": {
+    "id": "stringa univoca",
+    "categoria": "coupon | eventi | attivita",
+    "titolo": "riga in grassetto",
+    "testo": "una o due frasi",
+    "quando": "data e ora ISO 8601 con fuso",
+    "paese": "nome di dati/paesi.json, oppure null se vale per tutta la Marsica",
+    "collegamento": "{ \"tipo\": \"coupon\" | \"attivita\" | \"evento\", \"id\": \"...\" } oppure null",
+    "demo": "true per gli esempi"
+  },
+  "notifiche": [
+    {
+      "id": "demo-n-01",
+      "categoria": "coupon",
+      "titolo": "Nuovo coupon d'esempio ad Avezzano",
+      "testo": "«Colazione per due» al Bar del centro (esempio). Così apparirà un coupon nuovo nei paesi che segui.",
+      "quando": "2026-12-18T08:30:00+01:00",
+      "paese": "Avezzano",
+      "collegamento": { "tipo": "coupon", "id": "demo-01" },
+      "demo": true
+    },
+    {
+      "id": "demo-n-02",
+      "categoria": "coupon",
+      "titolo": "Un coupon salvato sta per scadere",
+      "testo": "«Pizza da asporto» (esempio) vale fino al 31 dicembre. Esempio di promemoria di scadenza.",
+      "quando": "2026-12-17T18:00:00+01:00",
+      "paese": "Avezzano",
+      "collegamento": { "tipo": "coupon", "id": "demo-03" },
+      "demo": true
+    },
+    {
+      "id": "demo-n-03",
+      "categoria": "attivita",
+      "titolo": "Un'attività che segui ha aggiornato la scheda",
+      "testo": "Esempio: quando un esercente cambia orari o pubblica un coupon, lo vedi qui. Nessuna attività reale ha inviato questo messaggio.",
+      "quando": "2026-12-16T12:15:00+01:00",
+      "paese": null,
+      "collegamento": null,
+      "demo": true
+    },
+    {
+      "id": "demo-n-04",
+      "categoria": "coupon",
+      "titolo": "Coupon d'esempio a Celano",
+      "testo": "«Menù del pranzo» al Ristorante aderente (esempio).",
+      "quando": "2026-12-15T11:00:00+01:00",
+      "paese": "Celano",
+      "collegamento": { "tipo": "coupon", "id": "demo-05" },
+      "demo": true
+    },
+    {
+      "id": "demo-n-05",
+      "categoria": "attivita",
+      "titolo": "Nuova attività nella Marsica",
+      "testo": "Esempio: quando un'attività si iscrive a MyAvezzano nei paesi che segui, ricevi un avviso.",
+      "quando": "2026-12-12T09:00:00+01:00",
+      "paese": null,
+      "collegamento": null,
+      "demo": true
+    }
+  ]
+}

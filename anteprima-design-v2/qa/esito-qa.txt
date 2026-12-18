@@ -1,0 +1,99 @@
+# Esito QA WebKit dell'anteprima v2 — 2026-12-18 (WebKit 26.6, Playwright 1.63; server locale 127.0.0.1:4310)
+# Comando: PLAYWRIGHT_BROWSERS_PATH=<webkit> node anteprima-design-v2/tools/qa-webkit.mjs http://127.0.0.1:4310/anteprima-design-v2/ <cartella>
+# Screenshot in questa cartella: QA_DSF=2 (Retina).
+
+WebKit 26.6
+OK   [iphone-390x844] nessun overflow orizzontale — 390/390
+OK   [iphone-390x844] barra in basso agganciata al bordo — bottom 844 / innerHeight 844, padding zona sicura 34px
+OK   [iphone-390x844] voci della barra >= 44px — [[78,55],[78,55],[78,55],[78,55],[78,55]]
+OK   [iphone-390x844] input di ricerca >= 16px — 16px
+OK   [iphone-390x844] dati di volo dell'apertura sotto il titolo, dentro il palco
+OK   [iphone-390x844] target touch >= 44px
+OK   [iphone-390x844] guida installazione iOS visibile in Safari
+OK   [iphone-390x844] barra raggiungibile dopo lo scroll — 844/844
+OK   [iphone-390x844] foglio hub aperto, sopra la zona sicura, con risultati — {"aperto":true,"top":59,"bottom":844,"ih":844,"risultati":6,"scrollBloccato":true}
+OK   [iphone-390x844] Esc chiude il foglio e sblocca lo scroll
+OK   [iphone-390x844] filtro Tagliacozzo mostra 10 righe per pagina — 10
+OK   [iphone-390x844] tocco su evento apre il foglio di dettaglio — Mixology Beer Competition 2026 → https://myavezzano.vercel.app/eventi/mixology-beer-competition-tagliacozzo-2026.html
+OK   [iphone-390x844] manifest con scope/start_url/id limitati alla v2 e icone complete — {"scope":"/anteprima-design-v2/","start":"/anteprima-design-v2/","id":"/anteprima-design-v2/","display":"standalone","icone":["192x192 any","512x512 any","192x192 maskable","512x512 maskable"],"apple":true,"capable":"yes","barra":"black-translucent","viewport":"width=device-width, initial-scale=1, viewport-fit=cover"}
+OK   [iphone-390x844] service worker registrato solo con scope /anteprima-design-v2/ — {"supportato":true,"scope":"http://127.0.0.1:4310/anteprima-design-v2/","tutte":["http://127.0.0.1:4310/anteprima-design-v2/"],"cache":["myavezzano-anteprima-v2-v2-2026-12-18-1"]}
+OK   [iphone-390x844] nessun errore in console
+OK   [iphone-390x844] nessuna richiesta verso altri domini
+OK   [iphone-393x852] nessun overflow orizzontale — 393/393
+OK   [iphone-393x852] barra in basso agganciata al bordo — bottom 852 / innerHeight 852, padding zona sicura 34px
+OK   [iphone-393x852] voci della barra >= 44px — [[79,55],[79,55],[79,55],[79,55],[79,55]]
+OK   [iphone-393x852] input di ricerca >= 16px — 16px
+OK   [iphone-393x852] dati di volo dell'apertura sotto il titolo, dentro il palco
+OK   [iphone-393x852] target touch >= 44px
+OK   [iphone-393x852] guida installazione iOS visibile in Safari
+OK   [iphone-393x852] barra raggiungibile dopo lo scroll — 852/852
+OK   [iphone-393x852] foglio hub aperto, sopra la zona sicura, con risultati — {"aperto":true,"top":71,"bottom":852,"ih":852,"risultati":6,"scrollBloccato":true}
+OK   [iphone-393x852] Esc chiude il foglio e sblocca lo scroll
+OK   [iphone-393x852] filtro Tagliacozzo mostra 10 righe per pagina — 10
+OK   [iphone-393x852] tocco su evento apre il foglio di dettaglio — Mixology Beer Competition 2026 → https://myavezzano.vercel.app/eventi/mixology-beer-competition-tagliacozzo-2026.html
+OK   [iphone-393x852] nessun errore in console
+OK   [iphone-393x852] nessuna richiesta verso altri domini
+OK   [iphone-430x932] nessun overflow orizzontale — 430/430
+OK   [iphone-430x932] barra in basso agganciata al bordo — bottom 932 / innerHeight 932, padding zona sicura 34px
+OK   [iphone-430x932] voci della barra >= 44px — [[86,55],[86,55],[86,55],[86,55],[86,55]]
+OK   [iphone-430x932] input di ricerca >= 16px — 16px
+OK   [iphone-430x932] dati di volo dell'apertura sotto il titolo, dentro il palco
+OK   [iphone-430x932] target touch >= 44px
+OK   [iphone-430x932] guida installazione iOS visibile in Safari
+OK   [iphone-430x932] barra raggiungibile dopo lo scroll — 932/932
+OK   [iphone-430x932] foglio hub aperto, sopra la zona sicura, con risultati — {"aperto":true,"top":71,"bottom":932,"ih":932,"risultati":6,"scrollBloccato":true}
+OK   [iphone-430x932] Esc chiude il foglio e sblocca lo scroll
+OK   [iphone-430x932] filtro Tagliacozzo mostra 10 righe per pagina — 10
+OK   [iphone-430x932] tocco su evento apre il foglio di dettaglio — Mixology Beer Competition 2026 → https://myavezzano.vercel.app/eventi/mixology-beer-competition-tagliacozzo-2026.html
+OK   [iphone-430x932] nessun errore in console
+OK   [iphone-430x932] nessuna richiesta verso altri domini
+OK   [android-360x780] nessun overflow orizzontale — 360/360
+OK   [android-360x780] barra in basso agganciata al bordo — bottom 780 / innerHeight 780, padding zona sicura 0px
+OK   [android-360x780] voci della barra >= 44px — [[72,55],[72,55],[72,55],[72,55],[72,55]]
+OK   [android-360x780] input di ricerca >= 16px — 16px
+OK   [android-360x780] dati di volo dell'apertura sotto il titolo, dentro il palco
+OK   [android-360x780] target touch >= 44px
+OK   [android-360x780] guida installazione iOS visibile in Safari
+OK   [android-360x780] barra raggiungibile dopo lo scroll — 780/780
+OK   [android-360x780] nessun errore in console
+OK   [android-360x780] nessuna richiesta verso altri domini
+OK   [iphone-orizzontale-844x390] nessun overflow orizzontale — 844/844
+OK   [iphone-orizzontale-844x390] barra in basso agganciata al bordo — bottom 390 / innerHeight 390, padding zona sicura 21px
+OK   [iphone-orizzontale-844x390] voci della barra >= 44px — [[150,49],[150,49],[150,49],[150,49],[150,49]]
+OK   [iphone-orizzontale-844x390] input di ricerca >= 16px — 16px
+OK   [iphone-orizzontale-844x390] dati di volo dell'apertura sotto il titolo, dentro il palco
+OK   [iphone-orizzontale-844x390] target touch >= 44px
+OK   [iphone-orizzontale-844x390] guida installazione iOS visibile in Safari
+OK   [iphone-orizzontale-844x390] barra raggiungibile dopo lo scroll — 390/390
+OK   [iphone-orizzontale-844x390] nessun errore in console
+OK   [iphone-orizzontale-844x390] nessuna richiesta verso altri domini
+OK   [iphone-393x852-standalone] nessun overflow orizzontale — 393/393
+OK   [iphone-393x852-standalone] barra in basso agganciata al bordo — bottom 852 / innerHeight 852, padding zona sicura 34px
+OK   [iphone-393x852-standalone] voci della barra >= 44px — [[79,55],[79,55],[79,55],[79,55],[79,55]]
+OK   [iphone-393x852-standalone] input di ricerca >= 16px — 16px
+OK   [iphone-393x852-standalone] dati di volo dell'apertura sotto il titolo, dentro il palco
+OK   [iphone-393x852-standalone] target touch >= 44px
+OK   [iphone-393x852-standalone] modalità standalone rilevata, guida installazione nascosta
+OK   [iphone-393x852-standalone] barra raggiungibile dopo lo scroll — 852/852
+OK   [iphone-393x852-standalone] nessun errore in console
+OK   [iphone-393x852-standalone] nessuna richiesta verso altri domini
+OK   [desktop-1440x900] nessun overflow orizzontale — 1440/1440
+OK   [desktop-1440x900] nessun palco con contenuto tagliato — palchi liberi: 0
+OK   [desktop-1440x900] nessun errore in console
+OK   [desktop-1024x768] nessun overflow orizzontale — 1024/1024
+OK   [desktop-1024x768] nessun palco con contenuto tagliato — palchi liberi: 0
+OK   [desktop-1024x768] nessun errore in console
+OK   [riflusso-320x568] nessun overflow orizzontale — 320/320
+OK   [riflusso-320x568] nessun palco con contenuto tagliato — palchi liberi: 0
+OK   [riflusso-320x568] nessun errore in console
+OK   [zoom200-iphone-390] nessun overflow orizzontale — 195/195
+OK   [zoom200-iphone-390] nessun palco con contenuto tagliato — palchi liberi: 2
+OK   [zoom200-iphone-390] nessun errore in console
+OK   [testo200-iphone-390] nessun overflow orizzontale — 390/390
+OK   [testo200-iphone-390] nessun palco con contenuto tagliato — palchi liberi: 2
+OK   [testo200-iphone-390] nessun errore in console
+OK   [chromium] la v2 è controllata dal proprio service worker
+OK   [chromium] la home del sito (fuori scope) non è controllata dal worker della v2 — null
+OK   [chromium] offline: la shell dell'anteprima si apre dalla cache — {"titolo":"Un volo sulla Marsica · anteprima di design v2 di MyAvezzano","avviso":true}
+
+92/92 controlli superati
