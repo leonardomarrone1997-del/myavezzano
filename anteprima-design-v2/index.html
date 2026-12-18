@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <!--
+    ANTEPRIMA DI DESIGN v2 "Un volo sulla Marsica" — NON È IL SITO LIVE.
+    Cartella isolata: non è copiata nel build di produzione (scripts/build-static.mjs) e non è collegata dal sito.
+    La v1 (anteprima-design/) è stata scartata e non è mai stata pubblicata.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Un volo sulla Marsica · anteprima di design v2 di MyAvezzano</title>
+  <meta name="description" content="Bozza di design non pubblicata per MyAvezzano: un volo da Piazza Risorgimento ad Avezzano fino a Tagliacozzo e Celano, con il calendario reale del sito.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="googlebot" content="noindex, nofollow">
+  <meta name="theme-color" content="#1C2226">
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Volo Marsica">
+  <meta property="og:title" content="Un volo sulla Marsica · anteprima di design MyAvezzano">
+  <meta property="og:description" content="Bozza di design non pubblicata. Non è il sito live di MyAvezzano.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone/segno.svg" type="image/svg+xml">
+  <link rel="icon" href="icone/icona-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="icone/apple-touch-icon.png">
+  <link rel="preload" href="fonts/fraunces-latin-opsz.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="v2.css">
+  <script src="v2.js" defer></script>
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <div class="barra-stato" aria-hidden="true"></div>
+  <p class="avviso-offline" data-offline hidden role="status">Sei offline: stai vedendo la copia salvata dell'anteprima.</p>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-rotta" viewBox="0 0 24 24"><path d="M5.5 18.5c2.5-.5 3.8-2.6 5.2-5.3 1.5-2.9 3.2-5.6 6.8-6.7" stroke-dasharray="2.2 2.6" /><circle cx="5" cy="18.8" r="2.2" /><circle cx="18.6" cy="6" r="2.2" /></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2" /><path d="M3.5 10h17M8 3v4M16 3v4" /></symbol>
+    <symbol id="i-anelli" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5.5" /><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" /></symbol>
+    <symbol id="i-notizie" viewBox="0 0 24 24"><path d="M4 5.5h12.5v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM16.5 9H20v9.5a2 2 0 0 1-2 2" /><path d="M7 9h6.5M7 12.5h6.5M7 16h4" /></symbol>
+    <symbol id="i-servizi" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z" /><circle cx="12" cy="10" r="2.3" /></symbol>
+    <symbol id="i-cerca" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" /><path d="m15 15 5 5" /></symbol>
+    <symbol id="i-chiudi" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></symbol>
+    <symbol id="i-esterno" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10" /></symbol>
+    <symbol id="i-condividi" viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4" /><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16" /></symbol>
+    <symbol id="i-aggiungi" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3.5" /><path d="M12 8.5v7M8.5 12h7" /></symbol>
+    <symbol id="i-biglietto" viewBox="0 0 24 24"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z" /><path d="M14 7v10" stroke-dasharray="1.6 1.8" /></symbol>
+    <symbol id="i-arco" viewBox="0 0 24 24"><path d="M5 20V11a7 7 0 0 1 14 0v9M9 20v-6a3 3 0 0 1 6 0v6M3 20h18" /></symbol>
+    <symbol id="i-farmacia" viewBox="0 0 24 24"><path d="M9.5 4h5v5.5H20v5h-5.5V20h-5v-5.5H4v-5h5.5z" /></symbol>
+    <symbol id="i-telefono" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.3a10 10 0 0 0 6.2 6.2l1.3-2 4 1.5v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z" /></symbol>
+    <symbol id="i-bus" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="14" rx="2.5" /><path d="M5 11h14M8 17.5V20M16 17.5V20" /><circle cx="8.5" cy="14.3" r=".9" fill="currentColor" /><circle cx="15.5" cy="14.3" r=".9" fill="currentColor" /></symbol>
+    <symbol id="i-parcheggio" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3" /><path d="M10 16.5V7.5h3a2.6 2.6 0 0 1 0 5.2h-3" /></symbol>
+    <symbol id="i-municipio" viewBox="0 0 24 24"><path d="M3.5 9.5 12 4l8.5 5.5M5 20h14M6.5 10.5V18M10 10.5V18M14 10.5V18M17.5 10.5V18" /></symbol>
+  </svg>
+
+  <main id="contenuto">
+    <!-- ======================= Decollo: la Marsica dal finestrino ======================= -->
+    <section class="tappa tappa--decollo" id="volo" aria-labelledby="titolo-volo" data-sezione="volo">
+      <div class="palco palco--decollo">
+        <header class="testata">
+          <p class="marchio"><svg class="marchio__segno" aria-hidden="true"><use href="#i-anelli" /></svg>MyAvezzano</p>
+          <p class="etichetta-anteprima">Anteprima di design v2</p>
+        </header>
+        <h1 id="titolo-volo" class="decollo__titolo">Un volo sulla Marsica</h1>
+        <figure class="finestrino">
+          <div class="finestrino__vetro">
+            <picture>
+              <source type="image/avif" srcset="foto/marsica-aerea-1x1-640.avif 640w, foto/marsica-aerea-1x1-854.avif 854w" sizes="(min-width: 1024px) 34vw, 88vw">
+              <source type="image/webp" srcset="foto/marsica-aerea-1x1-640.webp 640w, foto/marsica-aerea-1x1-854.webp 854w" sizes="(min-width: 1024px) 34vw, 88vw">
+              <img src="foto/marsica-aerea-1x1-640.jpg" srcset="foto/marsica-aerea-1x1-640.jpg 640w, foto/marsica-aerea-1x1-854.jpg 854w" sizes="(min-width: 1024px) 34vw, 88vw" width="854" height="854" fetchpriority="high" decoding="async" alt="Foto aerea di Avezzano: la città al centro, a sinistra i campi a scacchiera della piana del Fucino, a destra i rilievi boscosi del Monte Salviano.">
+            </picture>
+          </div>
+          <figcaption class="credito credito--scuro">Foto aerea del 6 maggio 2014 di <a href="https://commons.wikimedia.org/wiki/File:Avezzano_e_la_Madonna_di_Pietraquaria_foto_aerea_6_maggio_2014.JPG" rel="nofollow">Giulio Bertolaccini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" rel="nofollow license">CC BY-SA 4.0</a>, ritagliata.</figcaption>
+        </figure>
+        <dl class="hud">
+          <!-- dati:hud-decollo:inizio -->
+            <div><dt>Sotto</dt><dd>Avezzano e il Fucino</dd></div>
+            <div><dt>Quota del paese</dt><dd>695 m</dd></div>
+            <div><dt>Coordinate</dt><dd>42,031° N, 13,426° E</dd></div>
+          <!-- dati:hud-decollo:fine -->
+        </dl>
+      </div>
+
+      <div class="foglio">
+        <span class="foglio__maniglia" aria-hidden="true"></span>
+        <h2 class="foglio__titolo">Tre tappe, una rotta</h2>
+        <p class="foglio__lead">Si parte da Piazza Risorgimento ad Avezzano, si vola a ovest su Tagliacozzo e si chiude a Celano, sotto il castello. Scorri per seguire la rotta; il tasto con gli anelli, in basso, apre ricerca e mappa.</p>
+        <div class="rotta-mini">
+          <!-- dati:rotta-mini:inizio -->
+            <svg class="rotta-mini__svg" viewBox="-180 -79 304 113" aria-hidden="true" focusable="false">
+              <path class="rotta-mini__linea" d="M0 0L-127.6 -34.0L90.4 -48.8" />
+              <g class="rotta-mini__punto rotta-mini__punto--piazza"><circle r="9" /><circle r="3.5" /><text y="27">Avezzano</text></g>
+              <g class="rotta-mini__punto" transform="translate(-127.6 -34.0)"><circle r="6" /><text y="23">Tagliacozzo</text></g>
+              <g class="rotta-mini__punto" transform="translate(90.4 -48.8)"><circle r="6" /><text y="23">Celano</text></g>
+            </svg>
+          <!-- dati:rotta-mini:fine -->
+          <ol class="tappe">
+            <!-- dati:tappe-elenco:inizio -->
+              <li><a href="#avezzano"><span class="tappe__nome">Avezzano</span><span class="tappe__dato">partenza da Piazza Risorgimento, 695 m</span></a></li>
+              <li><a href="#tagliacozzo"><span class="tappe__nome">Tagliacozzo</span><span class="tappe__dato">14,7 km a ovest della piazza, 741 m</span></a></li>
+              <li><a href="#celano"><span class="tappe__nome">Celano</span><span class="tappe__dato">11,4 km a nord-est della piazza, 840 m</span></a></li>
+            <!-- dati:tappe-elenco:fine -->
+          </ol>
+        </div>
+
+        <section class="ora" aria-labelledby="titolo-ora">
+          <h3 id="titolo-ora" class="ora__titolo">Ora nella Marsica</h3>
+          <ul class="ora__voci">
+            <!-- dati:ora:inizio -->
+              <li><strong>95 appuntamenti</strong> in 19 comuni, dal 22 giugno al 1 settembre 2026.</li>
+              <li>La stagione caricata è finita: in attesa delle nuove date il calendario resta consultabile come archivio.</li>
+              <li>Calendario aggiornato al 16 luglio 2026.</li>
+            <!-- dati:ora:fine -->
+            <li class="ora__vuota"><span class="segnaposto">Contenuto da collegare</span> Avvisi e ultime notizie</li>
+          </ul>
+        </section>
+
+        <aside class="installa" data-installa hidden aria-labelledby="titolo-installa">
+          <h3 id="titolo-installa" class="installa__titolo">Prova l'anteprima come app</h3>
+          <ol class="installa__passi">
+            <li>In Safari tocca <span class="installa__tasto"><svg aria-hidden="true"><use href="#i-condividi" /></svg>Condividi</span> (nelle versioni più recenti è nel menu con i tre puntini).</li>
+            <li>Scegli <span class="installa__tasto"><svg aria-hidden="true"><use href="#i-aggiungi" /></svg>Aggiungi alla schermata Home</span>.</li>
+            <li>Apri <strong>Volo Marsica</strong> dalla Home: si avvia a tutto schermo.</li>
+          </ol>
+          <p class="installa__nota">Su iPhone non esiste un pulsante "Installa" automatico come su Chrome per Android.</p>
+          <button type="button" class="azione azione--leggera" data-chiudi-installa>Non ora</button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======================= Tappa 1: Avezzano ======================= -->
+    <section class="tappa tappa--avezzano" id="avezzano" aria-labelledby="titolo-avezzano" data-sezione="volo">
+      <div class="palco palco--mirino">
+        <dl class="hud">
+          <!-- dati:hud-avezzano:inizio -->
+            <div><dt>Tappa</dt><dd>1 di 3</dd></div>
+            <div><dt>Quota</dt><dd>695 m s.l.m.</dd></div>
+            <div><dt>Coordinate</dt><dd>42,031° N, 13,426° E</dd></div>
+          <!-- dati:hud-avezzano:fine -->
+        </dl>
+        <figure class="mirino">
+          <div class="mirino__cerchio">
+            <svg class="mirino__anelli" viewBox="-100 -100 200 200" aria-hidden="true" focusable="false">
+              <circle r="62" /><circle r="76" /><circle r="90" /><path d="M0-98V-84M0 84V98M-98 0H-84M84 0H98" />
+            </svg>
+            <div class="mirino__foto">
+              <picture>
+                <source type="image/avif" srcset="foto/avezzano-aerea-1x1-640.avif 640w, foto/avezzano-aerea-1x1-854.avif 854w" sizes="(min-width: 1024px) 30vw, 72vw">
+                <source type="image/webp" srcset="foto/avezzano-aerea-1x1-640.webp 640w, foto/avezzano-aerea-1x1-854.webp 854w" sizes="(min-width: 1024px) 30vw, 72vw">
+                <img src="foto/avezzano-aerea-1x1-640.jpg" srcset="foto/avezzano-aerea-1x1-640.jpg 640w, foto/avezzano-aerea-1x1-854.jpg 854w" sizes="(min-width: 1024px) 30vw, 72vw" width="854" height="854" loading="lazy" decoding="async" alt="Avezzano vista dall'aereo: il tessuto fitto di tetti rossi della città, le strade dritte che la attraversano e i campi verdi tutto intorno.">
+              </picture>
+            </div>
+          </div>
+          <figcaption class="credito credito--scuro">Foto aerea del 6 maggio 2014 di <a href="https://commons.wikimedia.org/wiki/File:Avezzano_foto_aerea_6_maggio_2014.JPG" rel="nofollow">Giulio Bertolaccini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" rel="nofollow license">CC BY-SA 4.0</a>, ritagliata.</figcaption>
+        </figure>
+        <p class="palco__quota" aria-hidden="true">695<span>m</span></p>
+      </div>
+
+      <div class="palco palco--piazza">
+        <figure class="piazza">
+          <div class="piazza__arco">
+            <picture>
+              <source media="(min-width: 1024px)" type="image/avif" srcset="foto/piazza-cattedrale-4x5-1080.avif 1080w, foto/piazza-cattedrale-4x5-1600.avif 1600w" sizes="58vw">
+              <source media="(min-width: 1024px)" type="image/webp" srcset="foto/piazza-cattedrale-4x5-1080.webp 1080w, foto/piazza-cattedrale-4x5-1600.webp 1600w" sizes="58vw">
+              <source media="(min-width: 1024px)" srcset="foto/piazza-cattedrale-4x5-1080.jpg 1080w, foto/piazza-cattedrale-4x5-1600.jpg 1600w" sizes="58vw">
+              <source type="image/avif" srcset="foto/piazza-cattedrale-verticale-640.avif 640w, foto/piazza-cattedrale-verticale-828.avif 828w, foto/piazza-cattedrale-verticale-1156.avif 1156w" sizes="100vw">
+              <source type="image/webp" srcset="foto/piazza-cattedrale-verticale-640.webp 640w, foto/piazza-cattedrale-verticale-828.webp 828w, foto/piazza-cattedrale-verticale-1156.webp 1156w" sizes="100vw">
+              <img src="foto/piazza-cattedrale-verticale-640.jpg" srcset="foto/piazza-cattedrale-verticale-640.jpg 640w, foto/piazza-cattedrale-verticale-828.jpg 828w, foto/piazza-cattedrale-verticale-1156.jpg 1156w" sizes="100vw" width="1156" height="2504" loading="lazy" decoding="async" alt="Piazza Risorgimento ad Avezzano in una giornata di sole: in fondo la facciata in pietra chiara della cattedrale dei Marsi con il rosone e il campanile, davanti la pavimentazione disegnata a grandi rombi.">
+            </picture>
+            <!-- Futura foto da drone propria o licenziata: aggiungere qui una <source> "foto/piazza-dall-alto-*". -->
+          </div>
+          <svg class="piazza__onde" viewBox="-200 -200 400 200" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
+            <path d="M-60 0a60 60 0 0 1 120 0" pathLength="1" /><path d="M-110 0a110 110 0 0 1 220 0" pathLength="1" /><path d="M-165 0a165 165 0 0 1 330 0" pathLength="1" />
+          </svg>
+          <figcaption class="credito credito--su-foto">Foto di <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_Avezzano.jpg" rel="nofollow">Valemdc77</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" rel="nofollow license">CC BY-SA 4.0</a>, ritagliata.</figcaption>
+        </figure>
+        <dl class="hud hud--su-foto">
+          <!-- dati:hud-piazza:inizio -->
+            <div><dt>Punto di ripresa</dt><dd>centro della piazza</dd></div>
+            <div><dt>Coordinate</dt><dd>42,035° N, 13,426° E</dd></div>
+            <div><dt>Direzione</dt><dd>verso la cattedrale</dd></div>
+          <!-- dati:hud-piazza:fine -->
+        </dl>
+      </div>
+
+      <article class="foglio">
+        <span class="foglio__maniglia" aria-hidden="true"></span>
+        <p class="foglio__tappa">Tappa 1 di 3</p>
+        <h2 id="titolo-avezzano" class="foglio__titolo">Avezzano</h2>
+        <p class="foglio__lead">Piazza Risorgimento e la cattedrale dei Marsi sono il centro del volo: ogni distanza della rotta si misura da qui.</p>
+        <p class="foglio__conta">
+          <!-- dati:conta-avezzano:inizio -->
+                <strong>21</strong> appuntamenti nel calendario della stagione
+          <!-- dati:conta-avezzano:fine -->
+        </p>
+        <h3 class="foglio__sottotitolo">In calendario ad Avezzano</h3>
+        <ul class="eventi eventi--breve">
+          <!-- dati:eventi-avezzano:inizio -->
+                <li class="evento" data-id="casa-chiusa" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-28">
+                  <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/casa-chiusa.html" rel="nofollow" data-apri-evento="casa-chiusa">
+                    <time class="evento__data" datetime="2026-07-28"><span class="evento__giorno">28</span><span class="evento__mese">lug</span></time>
+                    <span class="evento__corpo"><span class="evento__titolo">Casa chiusa. Ma non troppo</span><span class="evento__meta">Avezzano, teatro, martedì</span></span>
+                  </a>
+                </li>
+                <li class="evento" data-id="amarockriminale" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-30">
+                  <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/amarockriminale.html" rel="nofollow" data-apri-evento="amarockriminale">
+                    <time class="evento__data" datetime="2026-07-30"><span class="evento__giorno">30</span><span class="evento__mese">lug</span></time>
+                    <span class="evento__corpo"><span class="evento__titolo">AmaROCKriminale</span><span class="evento__meta">Avezzano, musica, giovedì</span></span>
+                  </a>
+                </li>
+                <li class="evento" data-id="starman" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-08-22">
+                  <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/starman.html" rel="nofollow" data-apri-evento="starman">
+                    <time class="evento__data" datetime="2026-08-22"><span class="evento__giorno">22</span><span class="evento__mese">ago</span></time>
+                    <span class="evento__corpo"><span class="evento__titolo">Starman</span><span class="evento__meta">Avezzano, musica, sabato</span></span>
+                  </a>
+                </li>
+          <!-- dati:eventi-avezzano:fine -->
+        </ul>
+        <a class="azione" href="#eventi" data-vai-filtro="avezzano">Tutti gli appuntamenti di Avezzano</a>
+        <figure class="vista-alto">
+          <div class="vista-alto__cornice" aria-hidden="true">
+            <svg viewBox="-60 -60 120 120" focusable="false"><circle r="54" /><circle r="38" /><circle r="22" /><path d="M-60 0H60M0-60V60" /><circle r="5" class="vista-alto__centro" /></svg>
+          </div>
+          <figcaption><span class="segnaposto">Foto da sostituire</span> Qui andrà una foto dall'alto di Piazza Risorgimento con cattedrale e fontana. Su Commons non c'è ancora uno scatto aereo della piazza con licenza libera: serve una ripresa con drone propria o licenziata.</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <div class="rotta" role="group" aria-label="Rotta da Avezzano a Tagliacozzo">
+      <!-- dati:rotta-1:inizio -->
+            <div class="rotta__bussola" style="--rotta: 285deg" aria-hidden="true">
+              <svg viewBox="-50 -50 100 100" focusable="false"><circle r="46" class="bussola__quadrante" /><path class="bussola__tacche" d="M0-46V-38M46 0H38M0 46V38M-46 0H-38" /><text y="-27" class="bussola__n">N</text><g class="bussola__ago"><path d="M0-34 6 0 0 8-6 0Z" /></g></svg>
+            </div>
+            <p class="rotta__verso">Verso <strong>Tagliacozzo</strong></p>
+            <dl class="rotta__dati">
+              <div><dt>Distanza</dt><dd>14,7 km in linea d'aria</dd></div>
+              <div><dt>Direzione</dt><dd>ovest, rotta 285°</dd></div>
+              <div><dt>Quota</dt><dd>da 695 a 741 m</dd></div>
+            </dl>
+      <!-- dati:rotta-1:fine -->
+    </div>
+
+    <!-- ======================= Tappa 2: Tagliacozzo ======================= -->
+    <section class="tappa tappa--tagliacozzo" id="tagliacozzo" aria-labelledby="titolo-tagliacozzo" data-sezione="volo">
+      <div class="palco palco--tetti">
+        <dl class="hud">
+          <!-- dati:hud-tagliacozzo:inizio -->
+            <div><dt>Tappa</dt><dd>2 di 3</dd></div>
+            <div><dt>Quota</dt><dd>741 m s.l.m.</dd></div>
+            <div><dt>Coordinate</dt><dd>42,069° N, 13,255° E</dd></div>
+          <!-- dati:hud-tagliacozzo:fine -->
+        </dl>
+        <figure class="tetti">
+          <div class="tetti__foto">
+            <picture>
+              <source media="(min-width: 1024px)" type="image/avif" srcset="foto/tagliacozzo-4x5-1080.avif 1080w, foto/tagliacozzo-4x5-1600.avif 1600w" sizes="58vw">
+              <source media="(min-width: 1024px)" type="image/webp" srcset="foto/tagliacozzo-4x5-1080.webp 1080w, foto/tagliacozzo-4x5-1600.webp 1600w" sizes="58vw">
+              <source media="(min-width: 1024px)" srcset="foto/tagliacozzo-4x5-1080.jpg 1080w, foto/tagliacozzo-4x5-1600.jpg 1600w" sizes="58vw">
+              <source type="image/avif" srcset="foto/tagliacozzo-verticale-640.avif 640w, foto/tagliacozzo-verticale-828.avif 828w, foto/tagliacozzo-verticale-1170.avif 1170w" sizes="100vw">
+              <source type="image/webp" srcset="foto/tagliacozzo-verticale-640.webp 640w, foto/tagliacozzo-verticale-828.webp 828w, foto/tagliacozzo-verticale-1170.webp 1170w" sizes="100vw">
+              <img src="foto/tagliacozzo-verticale-640.jpg" srcset="foto/tagliacozzo-verticale-640.jpg 640w, foto/tagliacozzo-verticale-828.jpg 828w, foto/tagliacozzo-verticale-1170.jpg 1170w" sizes="100vw" width="1170" height="2535" loading="lazy" decoding="async" alt="Tagliacozzo vista dall'alto e da lontano: le case dai tetti rossi risalgono una valle stretta tra due pareti di bosco, sotto un monte; in primo piano prati e campi.">
+            </picture>
+          </div>
+          <figcaption class="credito credito--su-foto">Foto di <a href="https://commons.wikimedia.org/wiki/File:View_Tagliacozzo.jpg" rel="nofollow">Marica Massaro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" rel="nofollow license">CC BY-SA 4.0</a>, ritagliata.</figcaption>
+        </figure>
+      </div>
+      <article class="foglio foglio--terracotta">
+        <span class="foglio__maniglia" aria-hidden="true"></span>
+        <p class="foglio__tappa">Tappa 2 di 3</p>
+        <h2 id="titolo-tagliacozzo" class="foglio__titolo">Tagliacozzo</h2>
+        <p class="foglio__lead">Case dai tetti in terracotta che risalgono la valle, ai piedi dei monti a ovest del Fucino. D'estate il chiostro di San Francesco e piazza Duca degli Abruzzi ospitano il Tagliacozzo Festival.</p>
+        <p class="foglio__conta">
+          <!-- dati:conta-tagliacozzo:inizio -->
+                <strong>24</strong> appuntamenti nel calendario della stagione
+          <!-- dati:conta-tagliacozzo:fine -->
+        </p>
+        <h3 class="foglio__sottotitolo">In calendario a Tagliacozzo</h3>
+        <ul class="eventi eventi--breve">
+          <!-- dati:eventi-tagliacozzo:inizio -->
+                <li class="evento" data-id="tagliacozzo-diario-narcisista" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-21">
+                  <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-diario-narcisista.html" rel="nofollow" data-apri-evento="tagliacozzo-diario-narcisista">
+                    <time class="evento__data" datetime="2026-08-21"><span class="evento__giorno">21</span><span class="evento__mese">ago</span></time>
+                    <span class="evento__corpo"><span class="evento__titolo">Diario di un narcisista perbene</span><span class="evento__meta">Tagliacozzo, teatro, venerdì</span></span>
+                  </a>
+                </li>
+                <li class="evento" data-id="tagliacozzo-francesco-gabbani" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-22" data-evidenza>
+                  <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-francesco-gabbani.html" rel="nofollow" data-apri-evento="tagliacozzo-francesco-gabbani">
+                    <time class="evento__data" datetime="2026-08-22"><span class="evento__giorno">22</span><span class="evento__mese">ago</span></time>
+                    <span class="evento__corpo"><span class="evento__titolo">Francesco Gabbani - Live Tour 2026</span><span class="evento__meta">Tagliacozzo, musica, sabato</span></span>
+                  </a>
+                </li>
+                <li class="evento" data-id="tagliacozzo-aldo-cazzullo-francesco" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-29">
+                  <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-aldo-cazzullo-francesco.html" rel="nofollow" data-apri-evento="tagliacozzo-aldo-cazzullo-francesco">
+                    <time class="evento__data" datetime="2026-08-29"><span class="evento__giorno">29</span><span class="evento__mese">ago</span></time>
+                    <span class="evento__corpo"><span class="evento__titolo">Aldo Cazzullo - Francesco</span><span class="evento__meta">Tagliacozzo, cultura, sabato</span></span>
+                  </a>
+                </li>
+          <!-- dati:eventi-tagliacozzo:fine -->
+        </ul>
+        <a class="azione" href="#eventi" data-vai-filtro="tagliacozzo">Tutti gli appuntamenti di Tagliacozzo</a>
+      </article>
+    </section>
+
+    <div class="rotta" role="group" aria-label="Rotta da Tagliacozzo a Celano">
+      <!-- dati:rotta-2:inizio -->
+            <div class="rotta__bussola" style="--rotta: 86deg" aria-hidden="true">
+              <svg viewBox="-50 -50 100 100" focusable="false"><circle r="46" class="bussola__quadrante" /><path class="bussola__tacche" d="M0-46V-38M46 0H38M0 46V38M-46 0H-38" /><text y="-27" class="bussola__n">N</text><g class="bussola__ago"><path d="M0-34 6 0 0 8-6 0Z" /></g></svg>
+            </div>
+            <p class="rotta__verso">Verso <strong>Celano</strong></p>
+            <dl class="rotta__dati">
+              <div><dt>Distanza</dt><dd>24,2 km in linea d'aria</dd></div>
+              <div><dt>Direzione</dt><dd>est, rotta 86°</dd></div>
+              <div><dt>Quota</dt><dd>da 741 a 840 m</dd></div>
+            </dl>
+      <!-- dati:rotta-2:fine -->
+    </div>
+
+    <!-- ======================= Tappa 3: Celano ======================= -->
+    <section class="tappa tappa--celano" id="celano" aria-labelledby="titolo-celano" data-sezione="volo">
+      <div class="palco palco--pietra">
+        <dl class="hud hud--chiaro">
+          <!-- dati:hud-celano:inizio -->
+            <div><dt>Tappa</dt><dd>3 di 3</dd></div>
+            <div><dt>Quota</dt><dd>840 m s.l.m.</dd></div>
+            <div><dt>Coordinate</dt><dd>42,084° N, 13,548° E</dd></div>
+          <!-- dati:hud-celano:fine -->
+        </dl>
+        <figure class="merli">
+          <div class="merli__foto">
+            <picture>
+              <source type="image/avif" srcset="foto/celano-4x3-640.avif 640w, foto/celano-4x3-960.avif 960w" sizes="(min-width: 1024px) 50vw, 100vw">
+              <source type="image/webp" srcset="foto/celano-4x3-640.webp 640w, foto/celano-4x3-960.webp 960w" sizes="(min-width: 1024px) 50vw, 100vw">
+              <img src="foto/celano-4x3-640.jpg" srcset="foto/celano-4x3-640.jpg 640w, foto/celano-4x3-960.jpg 960w" sizes="(min-width: 1024px) 50vw, 100vw" width="960" height="720" loading="lazy" decoding="async" alt="Il Castello Piccolomini di Celano visto dall'alto: mura merlate, torri quadrate agli angoli e torrioni circolari, sopra le case del paese; sullo sfondo la piana del Fucino.">
+            </picture>
+          </div>
+          <figcaption class="credito">Foto di <a href="https://commons.wikimedia.org/wiki/File:Celano_-_Castello_Piccolomini.jpg" rel="nofollow">Sdijuno</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" rel="nofollow license">CC BY-SA 4.0</a> (Wiki Loves Monuments 2023), ritagliata.</figcaption>
+        </figure>
+        <p class="palco__quota palco__quota--pietra" aria-hidden="true">840<span>m</span></p>
+      </div>
+      <article class="foglio">
+        <span class="foglio__maniglia" aria-hidden="true"></span>
+        <p class="foglio__tappa">Tappa 3 di 3</p>
+        <h2 id="titolo-celano" class="foglio__titolo">Celano</h2>
+        <p class="foglio__lead">Il Castello Piccolomini domina il paese e guarda la piana del Fucino: l'ultima tappa è anche la più alta.</p>
+        <p class="foglio__conta">
+          <!-- dati:conta-celano:inizio -->
+                <strong>2</strong> appuntamenti nel calendario della stagione
+          <!-- dati:conta-celano:fine -->
+        </p>
+        <h3 class="foglio__sottotitolo">In calendario a Celano</h3>
+        <ul class="eventi eventi--breve">
+          <!-- dati:eventi-celano:inizio -->
+                <li class="evento" data-id="celano-sagra-patata-fucino-2026" data-gruppo="celano" data-area="Celano" data-fine="2026-08-03">
+                  <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/celano-sagra-patata-fucino-2026.html" rel="nofollow" data-apri-evento="celano-sagra-patata-fucino-2026">
+                    <time class="evento__data" datetime="2026-08-01"><span class="evento__giorno">1</span><span class="evento__mese">ago</span></time>
+                    <span class="evento__corpo"><span class="evento__titolo">Sagra della Patata del Fucino IGP</span><span class="evento__meta">Celano, gastronomia, fino al 3 ago</span></span>
+                  </a>
+                </li>
+                <li class="evento" data-id="celano-fedez-summer-fest" data-gruppo="celano" data-area="Celano" data-fine="2026-08-26" data-evidenza>
+                  <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/celano-fedez-summer-fest.html" rel="nofollow" data-apri-evento="celano-fedez-summer-fest">
+                    <time class="evento__data" datetime="2026-08-26"><span class="evento__giorno">26</span><span class="evento__mese">ago</span></time>
+                    <span class="evento__corpo"><span class="evento__titolo">Fedez - S.M. Summer Fest</span><span class="evento__meta">Celano, musica, mercoledì</span></span>
+                  </a>
+                </li>
+          <!-- dati:eventi-celano:fine -->
+        </ul>
+        <a class="azione" href="#eventi" data-vai-filtro="celano">Tutti gli appuntamenti di Celano</a>
+      </article>
+    </section>
+
+    <!-- ======================= Calendario ======================= -->
+    <section class="sezione sezione--calendario" id="eventi" aria-labelledby="titolo-eventi" data-sezione="eventi">
+      <div class="sezione__dentro">
+        <header class="sezione__testa">
+          <h2 id="titolo-eventi" class="sezione__titolo">Calendario della Marsica</h2>
+          <p class="sezione__lead" data-nota-eventi>
+            <!-- dati:nota-eventi:inizio -->
+              Il calendario caricato va dal 22 giugno 2026 al 1 settembre 2026. La stagione è finita: finché non arrivano le nuove date, gli appuntamenti restano qui come archivio.
+            <!-- dati:nota-eventi:fine -->
+          </p>
+        </header>
+        <div class="filtri" role="group" aria-label="Filtra gli appuntamenti" data-filtri>
+          <!-- dati:filtri:inizio -->
+              <button type="button" class="chip" data-filtro="tutti" aria-pressed="true">Tutti <span class="chip__n">95</span></button>
+              <button type="button" class="chip" data-filtro="evidenza" aria-pressed="false">In evidenza <span class="chip__n">13</span></button>
+              <button type="button" class="chip" data-filtro="tagliacozzo" aria-pressed="false">Tagliacozzo <span class="chip__n">24</span></button>
+              <button type="button" class="chip" data-filtro="avezzano" aria-pressed="false">Avezzano <span class="chip__n">21</span></button>
+              <button type="button" class="chip" data-filtro="alba-fucens" aria-pressed="false">Alba Fucens <span class="chip__n">17</span></button>
+              <button type="button" class="chip" data-filtro="celano" aria-pressed="false">Celano <span class="chip__n">2</span></button>
+              <button type="button" class="chip" data-filtro="altri" aria-pressed="false">Altri comuni <span class="chip__n">31</span></button>
+          <!-- dati:filtri:fine -->
+        </div>
+        <p class="filtri__stato" data-stato-eventi aria-live="polite"></p>
+        <ol class="asse" data-lista-eventi>
+          <!-- dati:eventi:inizio -->
+              <li class="evento" data-id="carsoli-giardino-estivo" data-gruppo="altri" data-area="Carsoli" data-fine="2026-08-14">
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/carsoli-giardino-estivo.html" rel="nofollow" data-apri-evento="carsoli-giardino-estivo">
+                  <time class="evento__data" datetime="2026-06-22"><span class="evento__giorno">22</span><span class="evento__mese">giu</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Giardino Estivo Comune di Carsoli</span><span class="evento__meta">Carsoli, famiglie, fino al 14 ago</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="trasacco-centri-estivi" data-gruppo="altri" data-area="Trasacco" data-fine="2026-08-21">
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/trasacco-centri-estivi.html" rel="nofollow" data-apri-evento="trasacco-centri-estivi">
+                  <time class="evento__data" datetime="2026-06-22"><span class="evento__giorno">22</span><span class="evento__mese">giu</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Centri Estivi e Giardino Estivo Inclusivo</span><span class="evento__meta">Trasacco, famiglie, fino al 21 ago</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="patata-fucino-atleta-moderno" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-06-24">
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/patata-fucino-atleta-moderno.html" rel="nofollow" data-apri-evento="patata-fucino-atleta-moderno">
+                  <time class="evento__data" datetime="2026-06-24"><span class="evento__giorno">24</span><span class="evento__mese">giu</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Il valore della Patata del Fucino IGP per l&#39;atleta moderno</span><span class="evento__meta">Avezzano, incontro, mercoledì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="street-green-fest" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-06-24">
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/street-green-fest.html" rel="nofollow" data-apri-evento="street-green-fest">
+                  <time class="evento__data" datetime="2026-06-24"><span class="evento__giorno">24</span><span class="evento__mese">giu</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Street Green Fest</span><span class="evento__meta">Avezzano, ambiente, mercoledì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="just-music-saggi-2026" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-06-25">
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/just-music-saggi-2026.html" rel="nofollow" data-apri-evento="just-music-saggi-2026">
+                  <time class="evento__data" datetime="2026-06-24"><span class="evento__giorno">24</span><span class="evento__mese">giu</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Saggi Just Music Avezzano</span><span class="evento__meta">Avezzano, musica, fino al 25 giu</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="musicomania-giardino-musica" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-06-26">
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/musicomania-giardino-musica.html" rel="nofollow" data-apri-evento="musicomania-giardino-musica">
+                  <time class="evento__data" datetime="2026-06-26"><span class="evento__giorno">26</span><span class="evento__mese">giu</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Nel giardino della Musica</span><span class="evento__meta">Avezzano, musica, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="musicomania-canzonissima" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-06-26">
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/musicomania-canzonissima.html" rel="nofollow" data-apri-evento="musicomania-canzonissima">
+                  <time class="evento__data" datetime="2026-06-26"><span class="evento__giorno">26</span><span class="evento__mese">giu</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Canzonissima, dal &#39;58 al &#39;75</span><span class="evento__meta">Avezzano, musica, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="fai-parco-torlonia" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-06-27">
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/fai-parco-torlonia.html" rel="nofollow" data-apri-evento="fai-parco-torlonia">
+                  <time class="evento__data" datetime="2026-06-27"><span class="evento__giorno">27</span><span class="evento__mese">giu</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Visite guidate FAI al Parco Torlonia</span><span class="evento__meta">Avezzano, cultura, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="school-of-rock-2026" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-06-27">
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/school-of-rock-2026.html" rel="nofollow" data-apri-evento="school-of-rock-2026">
+                  <time class="evento__data" datetime="2026-06-27"><span class="evento__giorno">27</span><span class="evento__mese">giu</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">School of Rock 2026</span><span class="evento__meta">Avezzano, musica, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="stracittadina-avezzano" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-06-28">
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/stracittadina-avezzano.html" rel="nofollow" data-apri-evento="stracittadina-avezzano">
+                  <time class="evento__data" datetime="2026-06-28"><span class="evento__giorno">28</span><span class="evento__mese">giu</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">XIII Stracittadina di Avezzano</span><span class="evento__meta">Avezzano, sport, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="abruzzo-gran-tour" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-05" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/abruzzo-gran-tour.html" rel="nofollow" data-apri-evento="abruzzo-gran-tour">
+                  <time class="evento__data" datetime="2026-06-30"><span class="evento__giorno">30</span><span class="evento__mese">giu</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Abruzzo Gran Tour 2026 / Circuito di Avezzano</span><span class="evento__meta">Avezzano, motori, fino al 5 lug</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="musica-antiqua-latina" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-07-01" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/musica-antiqua-latina.html" rel="nofollow" data-apri-evento="musica-antiqua-latina">
+                  <time class="evento__data" datetime="2026-07-01"><span class="evento__giorno">1</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Ensemble Musica Antiqua Latina</span><span class="evento__meta">Alba Fucens, musica, mercoledì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="brava-bravissima" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-03" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/brava-bravissima.html" rel="nofollow" data-apri-evento="brava-bravissima">
+                  <time class="evento__data" datetime="2026-07-03"><span class="evento__giorno">3</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Brava, bravissima... anche meno</span><span class="evento__meta">Avezzano, teatro, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="scurcola-magia-90" data-gruppo="altri" data-area="Scurcola Marsicana" data-fine="2026-07-04" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/scurcola-magia-90.html" rel="nofollow" data-apri-evento="scurcola-magia-90">
+                  <time class="evento__data" datetime="2026-07-04"><span class="evento__giorno">4</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Magia 90</span><span class="evento__meta">Scurcola Marsicana, musica, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="colomba-elefante" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-05" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/colomba-elefante.html" rel="nofollow" data-apri-evento="colomba-elefante">
+                  <time class="evento__data" datetime="2026-07-05"><span class="evento__giorno">5</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">La colomba e l&#39;elefante</span><span class="evento__meta">Avezzano, teatro, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="de-profundis" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-07-08" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/de-profundis.html" rel="nofollow" data-apri-evento="de-profundis">
+                  <time class="evento__data" datetime="2026-07-08"><span class="evento__giorno">8</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">De Profundis</span><span class="evento__meta">Alba Fucens, teatro, mercoledì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="dopo-cristo" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-09" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/dopo-cristo.html" rel="nofollow" data-apri-evento="dopo-cristo">
+                  <time class="evento__data" datetime="2026-07-09"><span class="evento__giorno">9</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Dopo Cristo</span><span class="evento__meta">Avezzano, teatro, giovedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="pezzi" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-10" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/pezzi.html" rel="nofollow" data-apri-evento="pezzi">
+                  <time class="evento__data" datetime="2026-07-10"><span class="evento__giorno">10</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Pezzi</span><span class="evento__meta">Avezzano, teatro, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="mixology-beer-competition-tagliacozzo-2026" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-07-11" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/mixology-beer-competition-tagliacozzo-2026.html" rel="nofollow" data-apri-evento="mixology-beer-competition-tagliacozzo-2026">
+                  <time class="evento__data" datetime="2026-07-11"><span class="evento__giorno">11</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Mixology Beer Competition 2026</span><span class="evento__meta">Tagliacozzo, segnalazione, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="nando-citarella" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-12" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/nando-citarella.html" rel="nofollow" data-apri-evento="nando-citarella">
+                  <time class="evento__data" datetime="2026-07-12"><span class="evento__giorno">12</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Nando Citarella e i Tamburi del Vesuvio</span><span class="evento__meta">Avezzano, musica, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="lievito-madre" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-07-17" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/lievito-madre.html" rel="nofollow" data-apri-evento="lievito-madre">
+                  <time class="evento__data" datetime="2026-07-17"><span class="evento__giorno">17</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Lievito Madre</span><span class="evento__meta">Alba Fucens, teatro, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="scurcola-laudato-si" data-gruppo="altri" data-area="Scurcola Marsicana" data-fine="2026-07-17" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/scurcola-laudato-si.html" rel="nofollow" data-apri-evento="scurcola-laudato-si">
+                  <time class="evento__data" datetime="2026-07-17"><span class="evento__giorno">17</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Laudato Si&#39;</span><span class="evento__meta">Scurcola Marsicana, musica, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="processo-ombra-asino" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-07-19" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/processo-ombra-asino.html" rel="nofollow" data-apri-evento="processo-ombra-asino">
+                  <time class="evento__data" datetime="2026-07-19"><span class="evento__giorno">19</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Processo per l&#39;ombra di un asino</span><span class="evento__meta">Alba Fucens, teatro, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="io-mimmo-m" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-23" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/io-mimmo-m.html" rel="nofollow" data-apri-evento="io-mimmo-m">
+                  <time class="evento__data" datetime="2026-07-23"><span class="evento__giorno">23</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Io Mimmo M - Omaggio a Modugno</span><span class="evento__meta">Avezzano, musica, giovedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="ulisse-donne" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-24" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/ulisse-donne.html" rel="nofollow" data-apri-evento="ulisse-donne">
+                  <time class="evento__data" datetime="2026-07-24"><span class="evento__giorno">24</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Ulisse e le donne</span><span class="evento__meta">Avezzano, teatro, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="bb-day-borgorose-2026" data-gruppo="altri" data-area="Borgorose" data-fine="2026-07-26" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/bb-day-borgorose-2026.html" rel="nofollow" data-apri-evento="bb-day-borgorose-2026">
+                  <time class="evento__data" datetime="2026-07-24"><span class="evento__giorno">24</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">BB Day 2026</span><span class="evento__meta">Borgorose, musica, fino al 26 lug</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="requeen" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-25" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/requeen.html" rel="nofollow" data-apri-evento="requeen">
+                  <time class="evento__data" datetime="2026-07-25"><span class="evento__giorno">25</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">ReQueen</span><span class="evento__meta">Avezzano, musica, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="malato-immaginario" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-26" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/malato-immaginario.html" rel="nofollow" data-apri-evento="malato-immaginario">
+                  <time class="evento__data" datetime="2026-07-26"><span class="evento__giorno">26</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Il malato immaginario</span><span class="evento__meta">Avezzano, teatro, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="scurcola-polimniae" data-gruppo="altri" data-area="Scurcola Marsicana" data-fine="2026-07-26" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/scurcola-polimniae.html" rel="nofollow" data-apri-evento="scurcola-polimniae">
+                  <time class="evento__data" datetime="2026-07-26"><span class="evento__giorno">26</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Polimniae</span><span class="evento__meta">Scurcola Marsicana, musica, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="casa-chiusa" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-28" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/casa-chiusa.html" rel="nofollow" data-apri-evento="casa-chiusa">
+                  <time class="evento__data" datetime="2026-07-28"><span class="evento__giorno">28</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Casa chiusa. Ma non troppo</span><span class="evento__meta">Avezzano, teatro, martedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="amarockriminale" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-07-30" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/amarockriminale.html" rel="nofollow" data-apri-evento="amarockriminale">
+                  <time class="evento__data" datetime="2026-07-30"><span class="evento__giorno">30</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">AmaROCKriminale</span><span class="evento__meta">Avezzano, musica, giovedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-san-francesco-molinari" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-07-31" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-san-francesco-molinari.html" rel="nofollow" data-apri-evento="tagliacozzo-san-francesco-molinari">
+                  <time class="evento__data" datetime="2026-07-31"><span class="evento__giorno">31</span><span class="evento__mese">lug</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Faccia a faccia con San Francesco</span><span class="evento__meta">Tagliacozzo, teatro, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-don-chisciotte" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-01" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-don-chisciotte.html" rel="nofollow" data-apri-evento="tagliacozzo-don-chisciotte">
+                  <time class="evento__data" datetime="2026-08-01"><span class="evento__giorno">1</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Don Chisciotte</span><span class="evento__meta">Tagliacozzo, teatro, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="pescina-miele-parco-1" data-gruppo="altri" data-area="Pescina" data-fine="2026-08-01" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/pescina-miele-parco-1.html" rel="nofollow" data-apri-evento="pescina-miele-parco-1">
+                  <time class="evento__data" datetime="2026-08-01"><span class="evento__giorno">1</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Alla scoperta del miele del Parco Sirente Velino</span><span class="evento__meta">Pescina, territorio, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="ortucchio-rievocazione-trebbiatura-2026" data-gruppo="altri" data-area="Ortucchio" data-fine="2026-08-01" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/ortucchio-rievocazione-trebbiatura-2026.html" rel="nofollow" data-apri-evento="ortucchio-rievocazione-trebbiatura-2026">
+                  <time class="evento__data" datetime="2026-08-01"><span class="evento__giorno">1</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Rievocazione della Trebbiatura</span><span class="evento__meta">Ortucchio, territorio, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="celano-sagra-patata-fucino-2026" data-gruppo="celano" data-area="Celano" data-fine="2026-08-03" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/celano-sagra-patata-fucino-2026.html" rel="nofollow" data-apri-evento="celano-sagra-patata-fucino-2026">
+                  <time class="evento__data" datetime="2026-08-01"><span class="evento__giorno">1</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Sagra della Patata del Fucino IGP</span><span class="evento__meta">Celano, gastronomia, fino al 3 ago</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="gioia-sagra-cinghiale-2026" data-gruppo="altri" data-area="Gioia dei Marsi" data-fine="2026-08-01" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/gioia-sagra-cinghiale-2026.html" rel="nofollow" data-apri-evento="gioia-sagra-cinghiale-2026">
+                  <time class="evento__data" datetime="2026-08-01"><span class="evento__giorno">1</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Sagra del Cinghiale</span><span class="evento__meta">Gioia dei Marsi, gastronomia, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="unico-grande-amore" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-02" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/unico-grande-amore.html" rel="nofollow" data-apri-evento="unico-grande-amore">
+                  <time class="evento__data" datetime="2026-08-02"><span class="evento__giorno">2</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Unico grande amore</span><span class="evento__meta">Alba Fucens, teatro, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-biancaneve" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-02" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-biancaneve.html" rel="nofollow" data-apri-evento="tagliacozzo-biancaneve">
+                  <time class="evento__data" datetime="2026-08-02"><span class="evento__giorno">2</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Biancaneve e i sette nani</span><span class="evento__meta">Tagliacozzo, teatro, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="fratello-sole-sorella-luna" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-02" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/fratello-sole-sorella-luna.html" rel="nofollow" data-apri-evento="fratello-sole-sorella-luna">
+                  <time class="evento__data" datetime="2026-08-02"><span class="evento__giorno">2</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Fratello Sole, Sorella Luna</span><span class="evento__meta">Alba Fucens, musica, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="io-e-vito" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-03" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/io-e-vito.html" rel="nofollow" data-apri-evento="io-e-vito">
+                  <time class="evento__data" datetime="2026-08-03"><span class="evento__giorno">3</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Io e Vito</span><span class="evento__meta">Alba Fucens, teatro, lunedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-verdi-125" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-03" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-verdi-125.html" rel="nofollow" data-apri-evento="tagliacozzo-verdi-125">
+                  <time class="evento__data" datetime="2026-08-03"><span class="evento__giorno">3</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Verdi 125 - Omaggio al genio di Busseto</span><span class="evento__meta">Tagliacozzo, musica, lunedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="truculentus-plauto" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-03" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/truculentus-plauto.html" rel="nofollow" data-apri-evento="truculentus-plauto">
+                  <time class="evento__data" datetime="2026-08-03"><span class="evento__giorno">3</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Truculentus di Plauto</span><span class="evento__meta">Alba Fucens, teatro, lunedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="nebbie-nord" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-04" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/nebbie-nord.html" rel="nofollow" data-apri-evento="nebbie-nord">
+                  <time class="evento__data" datetime="2026-08-04"><span class="evento__giorno">4</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Le nebbie del Nord</span><span class="evento__meta">Alba Fucens, teatro, martedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-bachanale" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-04" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-bachanale.html" rel="nofollow" data-apri-evento="tagliacozzo-bachanale">
+                  <time class="evento__data" datetime="2026-08-04"><span class="evento__giorno">4</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Bachanale</span><span class="evento__meta">Tagliacozzo, musica, martedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-beethoven-5" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-05" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-beethoven-5.html" rel="nofollow" data-apri-evento="tagliacozzo-beethoven-5">
+                  <time class="evento__data" datetime="2026-08-05"><span class="evento__giorno">5</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Beethoven 5</span><span class="evento__meta">Tagliacozzo, musica, mercoledì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="supplici-moni-ovadia" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-05" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/supplici-moni-ovadia.html" rel="nofollow" data-apri-evento="supplici-moni-ovadia">
+                  <time class="evento__data" datetime="2026-08-05"><span class="evento__giorno">5</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Le Supplici</span><span class="evento__meta">Alba Fucens, teatro, mercoledì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="gioia-casali-aschi-festa-2026" data-gruppo="altri" data-area="Gioia dei Marsi" data-fine="2026-08-06" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/gioia-casali-aschi-festa-2026.html" rel="nofollow" data-apri-evento="gioia-casali-aschi-festa-2026">
+                  <time class="evento__data" datetime="2026-08-05"><span class="evento__giorno">5</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Festa Patronale ai Casali d&#39;Aschi</span><span class="evento__meta">Gioia dei Marsi, segnalazione, fino al 6 ago</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="cene-rap-pola" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-06" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/cene-rap-pola.html" rel="nofollow" data-apri-evento="cene-rap-pola">
+                  <time class="evento__data" datetime="2026-08-06"><span class="evento__giorno">6</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Cene Rap Pola</span><span class="evento__meta">Alba Fucens, teatro, giovedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-duke-ellington" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-06" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-duke-ellington.html" rel="nofollow" data-apri-evento="tagliacozzo-duke-ellington">
+                  <time class="evento__data" datetime="2026-08-06"><span class="evento__giorno">6</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Duke Ellington</span><span class="evento__meta">Tagliacozzo, musica, giovedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-antonino" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-07" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-antonino.html" rel="nofollow" data-apri-evento="tagliacozzo-antonino">
+                  <time class="evento__data" datetime="2026-08-07"><span class="evento__giorno">7</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Antonino - La voce che resta</span><span class="evento__meta">Tagliacozzo, musica, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="antigone-teatro-guerra" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-07" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/antigone-teatro-guerra.html" rel="nofollow" data-apri-evento="antigone-teatro-guerra">
+                  <time class="evento__data" datetime="2026-08-07"><span class="evento__giorno">7</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Antigone - cronache di un teatro di guerra</span><span class="evento__meta">Alba Fucens, teatro, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-beppe-barra" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-08" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-beppe-barra.html" rel="nofollow" data-apri-evento="tagliacozzo-beppe-barra">
+                  <time class="evento__data" datetime="2026-08-08"><span class="evento__giorno">8</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Beppe Barra - Napoli, l&#39;anima e il suono</span><span class="evento__meta">Tagliacozzo, musica, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="pescina-miele-parco-2" data-gruppo="altri" data-area="Pescina" data-fine="2026-08-08" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/pescina-miele-parco-2.html" rel="nofollow" data-apri-evento="pescina-miele-parco-2">
+                  <time class="evento__data" datetime="2026-08-08"><span class="evento__giorno">8</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Alla scoperta del miele del Parco Sirente Velino</span><span class="evento__meta">Pescina, territorio, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="aielli-santi-patroni-2026" data-gruppo="altri" data-area="Aielli" data-fine="2026-08-30" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/aielli-santi-patroni-2026.html" rel="nofollow" data-apri-evento="aielli-santi-patroni-2026">
+                  <time class="evento__data" datetime="2026-08-08"><span class="evento__giorno">8</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Festeggiamenti dei Santi Patroni</span><span class="evento__meta">Aielli, segnalazione, fino al 30 ago</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="castellafiume-karaoke-regionale-2026" data-gruppo="altri" data-area="Castellafiume" data-fine="2026-08-08" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/castellafiume-karaoke-regionale-2026.html" rel="nofollow" data-apri-evento="castellafiume-karaoke-regionale-2026">
+                  <time class="evento__data" datetime="2026-08-08"><span class="evento__giorno">8</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Finale Regionale Karaoke Abruzzo</span><span class="evento__meta">Castellafiume, musica, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="ortucchio-sagra-ranocchia-2026" data-gruppo="altri" data-area="Ortucchio" data-fine="2026-08-08" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/ortucchio-sagra-ranocchia-2026.html" rel="nofollow" data-apri-evento="ortucchio-sagra-ranocchia-2026">
+                  <time class="evento__data" datetime="2026-08-08"><span class="evento__giorno">8</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Gran Sagra della Ranocchia</span><span class="evento__meta">Ortucchio, gastronomia, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="lecce-marsi-notte-bianca-2026" data-gruppo="altri" data-area="Lecce nei Marsi" data-fine="2026-08-08" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/lecce-marsi-notte-bianca-2026.html" rel="nofollow" data-apri-evento="lecce-marsi-notte-bianca-2026">
+                  <time class="evento__data" datetime="2026-08-08"><span class="evento__giorno">8</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Notte Bianca</span><span class="evento__meta">Lecce nei Marsi, segnalazione, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-napulammore" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-09" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-napulammore.html" rel="nofollow" data-apri-evento="tagliacozzo-napulammore">
+                  <time class="evento__data" datetime="2026-08-09"><span class="evento__giorno">9</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Napulammore</span><span class="evento__meta">Tagliacozzo, musica, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-caccamo-battiato" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-09" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-caccamo-battiato.html" rel="nofollow" data-apri-evento="tagliacozzo-caccamo-battiato">
+                  <time class="evento__data" datetime="2026-08-09"><span class="evento__giorno">9</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Giovanni Caccamo - Omaggio a Battiato</span><span class="evento__meta">Tagliacozzo, musica, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="lastronza" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-10" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/lastronza.html" rel="nofollow" data-apri-evento="lastronza">
+                  <time class="evento__data" datetime="2026-08-10"><span class="evento__giorno">10</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">LaStronza</span><span class="evento__meta">Alba Fucens, teatro, lunedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-stars-pop-rock" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-10" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-stars-pop-rock.html" rel="nofollow" data-apri-evento="tagliacozzo-stars-pop-rock">
+                  <time class="evento__data" datetime="2026-08-10"><span class="evento__giorno">10</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Stars - A Pop Rock Celebration</span><span class="evento__meta">Tagliacozzo, musica, lunedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="gioia-sagra-sagna-2026" data-gruppo="altri" data-area="Gioia dei Marsi" data-fine="2026-08-10" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/gioia-sagra-sagna-2026.html" rel="nofollow" data-apri-evento="gioia-sagra-sagna-2026">
+                  <time class="evento__data" datetime="2026-08-10"><span class="evento__giorno">10</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Sagra della Sagna Gioiese</span><span class="evento__meta">Gioia dei Marsi, gastronomia, lunedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-cinema-paradise" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-11" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-cinema-paradise.html" rel="nofollow" data-apri-evento="tagliacozzo-cinema-paradise">
+                  <time class="evento__data" datetime="2026-08-11"><span class="evento__giorno">11</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Cinema Paradise</span><span class="evento__meta">Tagliacozzo, musica, martedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-rita-pavone" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-12" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-rita-pavone.html" rel="nofollow" data-apri-evento="tagliacozzo-rita-pavone">
+                  <time class="evento__data" datetime="2026-08-12"><span class="evento__giorno">12</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Rita Pavone</span><span class="evento__meta">Tagliacozzo, musica, mercoledì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="gioia-sagra-piliero-2026" data-gruppo="altri" data-area="Gioia dei Marsi" data-fine="2026-08-12" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/gioia-sagra-piliero-2026.html" rel="nofollow" data-apri-evento="gioia-sagra-piliero-2026">
+                  <time class="evento__data" datetime="2026-08-12"><span class="evento__giorno">12</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Sagra del Piliero</span><span class="evento__meta">Gioia dei Marsi, gastronomia, mercoledì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-belinda-davids" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-13" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-belinda-davids.html" rel="nofollow" data-apri-evento="tagliacozzo-belinda-davids">
+                  <time class="evento__data" datetime="2026-08-13"><span class="evento__giorno">13</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Belinda Davids &amp; Orchestra</span><span class="evento__meta">Tagliacozzo, musica, giovedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="pescina-festa-assunta-san-luigi-2026" data-gruppo="altri" data-area="Pescina" data-fine="2026-08-14" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/pescina-festa-assunta-san-luigi-2026.html" rel="nofollow" data-apri-evento="pescina-festa-assunta-san-luigi-2026">
+                  <time class="evento__data" datetime="2026-08-13"><span class="evento__giorno">13</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Festa della Madonna Assunta e San Luigi Gonzaga</span><span class="evento__meta">Pescina, segnalazione, fino al 14 ago</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="ortona-marsi-sagra-pappardelle-2026" data-gruppo="altri" data-area="Ortona dei Marsi" data-fine="2026-08-13" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/ortona-marsi-sagra-pappardelle-2026.html" rel="nofollow" data-apri-evento="ortona-marsi-sagra-pappardelle-2026">
+                  <time class="evento__data" datetime="2026-08-13"><span class="evento__giorno">13</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Sagra delle Pappardelle</span><span class="evento__meta">Ortona dei Marsi, gastronomia, giovedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="scurcola-bach-violoncello" data-gruppo="altri" data-area="Scurcola Marsicana" data-fine="2026-08-14" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/scurcola-bach-violoncello.html" rel="nofollow" data-apri-evento="scurcola-bach-violoncello">
+                  <time class="evento__data" datetime="2026-08-14"><span class="evento__giorno">14</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Bach e il violoncello</span><span class="evento__meta">Scurcola Marsicana, musica, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-turandot" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-14" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-turandot.html" rel="nofollow" data-apri-evento="tagliacozzo-turandot">
+                  <time class="evento__data" datetime="2026-08-14"><span class="evento__giorno">14</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Turandot non esiste</span><span class="evento__meta">Tagliacozzo, teatro, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="bisegna-festa-san-rocco-2026" data-gruppo="altri" data-area="Bisegna" data-fine="2026-08-16" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/bisegna-festa-san-rocco-2026.html" rel="nofollow" data-apri-evento="bisegna-festa-san-rocco-2026">
+                  <time class="evento__data" datetime="2026-08-14"><span class="evento__giorno">14</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Festa di San Rocco</span><span class="evento__meta">Bisegna, segnalazione, fino al 16 ago</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="pescina-miele-parco-3" data-gruppo="altri" data-area="Pescina" data-fine="2026-08-16" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/pescina-miele-parco-3.html" rel="nofollow" data-apri-evento="pescina-miele-parco-3">
+                  <time class="evento__data" datetime="2026-08-16"><span class="evento__giorno">16</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Alla scoperta del miele del Parco Sirente Velino</span><span class="evento__meta">Pescina, territorio, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="pescasseroli-bandabardo-2026" data-gruppo="altri" data-area="Pescasseroli" data-fine="2026-08-16" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/pescasseroli-bandabardo-2026.html" rel="nofollow" data-apri-evento="pescasseroli-bandabardo-2026">
+                  <time class="evento__data" datetime="2026-08-16"><span class="evento__giorno">16</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Bandabardo</span><span class="evento__meta">Pescasseroli, musica, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-concerto-alba" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-17" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-concerto-alba.html" rel="nofollow" data-apri-evento="tagliacozzo-concerto-alba">
+                  <time class="evento__data" datetime="2026-08-17"><span class="evento__giorno">17</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Concerto all&#39;alba</span><span class="evento__meta">Tagliacozzo, musica, lunedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="elena-sparta" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-17" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/elena-sparta.html" rel="nofollow" data-apri-evento="elena-sparta">
+                  <time class="evento__data" datetime="2026-08-17"><span class="evento__giorno">17</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Elena di Sparta</span><span class="evento__meta">Alba Fucens, teatro, lunedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-enrico-brignano" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-17" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-enrico-brignano.html" rel="nofollow" data-apri-evento="tagliacozzo-enrico-brignano">
+                  <time class="evento__data" datetime="2026-08-17"><span class="evento__giorno">17</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Enrico Brignano - Bello di mamma 2026</span><span class="evento__meta">Tagliacozzo, teatro, lunedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="mistero-contessa" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-18" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/mistero-contessa.html" rel="nofollow" data-apri-evento="mistero-contessa">
+                  <time class="evento__data" datetime="2026-08-18"><span class="evento__giorno">18</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Il mistero della Contessa di Alba Fucens</span><span class="evento__meta">Alba Fucens, teatro, martedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-tony-hadley" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-18" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-tony-hadley.html" rel="nofollow" data-apri-evento="tagliacozzo-tony-hadley">
+                  <time class="evento__data" datetime="2026-08-18"><span class="evento__giorno">18</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Tony Hadley Live in Symphony</span><span class="evento__meta">Tagliacozzo, musica, martedì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="due-come-noi" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-19" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/due-come-noi.html" rel="nofollow" data-apri-evento="due-come-noi">
+                  <time class="evento__data" datetime="2026-08-19"><span class="evento__giorno">19</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Due come noi</span><span class="evento__meta">Alba Fucens, teatro, mercoledì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-de-andre" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-19" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-de-andre.html" rel="nofollow" data-apri-evento="tagliacozzo-de-andre">
+                  <time class="evento__data" datetime="2026-08-19"><span class="evento__giorno">19</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">De Andre canta De Andre</span><span class="evento__meta">Tagliacozzo, musica, mercoledì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="pescina-festival-siloniano-2026" data-gruppo="altri" data-area="Pescina" data-fine="2026-08-23" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/pescina-festival-siloniano-2026.html" rel="nofollow" data-apri-evento="pescina-festival-siloniano-2026">
+                  <time class="evento__data" datetime="2026-08-20"><span class="evento__giorno">20</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Festival Siloniano</span><span class="evento__meta">Pescina, cultura, fino al 23 ago</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="kitchen-stories" data-gruppo="alba-fucens" data-area="Alba Fucens" data-fine="2026-08-21" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/kitchen-stories.html" rel="nofollow" data-apri-evento="kitchen-stories">
+                  <time class="evento__data" datetime="2026-08-21"><span class="evento__giorno">21</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Kitchen Stories</span><span class="evento__meta">Alba Fucens, teatro, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-diario-narcisista" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-21" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-diario-narcisista.html" rel="nofollow" data-apri-evento="tagliacozzo-diario-narcisista">
+                  <time class="evento__data" datetime="2026-08-21"><span class="evento__giorno">21</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Diario di un narcisista perbene</span><span class="evento__meta">Tagliacozzo, teatro, venerdì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="starman" data-gruppo="avezzano" data-area="Avezzano" data-fine="2026-08-22" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/starman.html" rel="nofollow" data-apri-evento="starman">
+                  <time class="evento__data" datetime="2026-08-22"><span class="evento__giorno">22</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Starman</span><span class="evento__meta">Avezzano, musica, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-francesco-gabbani" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-22" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-francesco-gabbani.html" rel="nofollow" data-apri-evento="tagliacozzo-francesco-gabbani">
+                  <time class="evento__data" datetime="2026-08-22"><span class="evento__giorno">22</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Francesco Gabbani - Live Tour 2026</span><span class="evento__meta">Tagliacozzo, musica, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="pescina-miele-parco-4" data-gruppo="altri" data-area="Pescina" data-fine="2026-08-22" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/pescina-miele-parco-4.html" rel="nofollow" data-apri-evento="pescina-miele-parco-4">
+                  <time class="evento__data" datetime="2026-08-22"><span class="evento__giorno">22</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Alla scoperta del miele del Parco Sirente Velino</span><span class="evento__meta">Pescina, territorio, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="luco-fred-de-palma" data-gruppo="altri" data-area="Luco dei Marsi" data-fine="2026-08-22" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/luco-fred-de-palma.html" rel="nofollow" data-apri-evento="luco-fred-de-palma">
+                  <time class="evento__data" datetime="2026-08-22"><span class="evento__giorno">22</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Fred De Palma</span><span class="evento__meta">Luco dei Marsi, musica, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="carsoli-fausto-leali" data-gruppo="altri" data-area="Carsoli" data-fine="2026-08-23" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/carsoli-fausto-leali.html" rel="nofollow" data-apri-evento="carsoli-fausto-leali">
+                  <time class="evento__data" datetime="2026-08-23"><span class="evento__giorno">23</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Fausto Leali</span><span class="evento__meta">Carsoli, musica, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="luco-le-vibrazioni" data-gruppo="altri" data-area="Luco dei Marsi" data-fine="2026-08-23" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/luco-le-vibrazioni.html" rel="nofollow" data-apri-evento="luco-le-vibrazioni">
+                  <time class="evento__data" datetime="2026-08-23"><span class="evento__giorno">23</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Le Vibrazioni</span><span class="evento__meta">Luco dei Marsi, musica, domenica</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="celano-fedez-summer-fest" data-gruppo="celano" data-area="Celano" data-fine="2026-08-26" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/celano-fedez-summer-fest.html" rel="nofollow" data-apri-evento="celano-fedez-summer-fest">
+                  <time class="evento__data" datetime="2026-08-26"><span class="evento__giorno">26</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Fedez - S.M. Summer Fest</span><span class="evento__meta">Celano, musica, mercoledì</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="tagliacozzo-aldo-cazzullo-francesco" data-gruppo="tagliacozzo" data-area="Tagliacozzo" data-fine="2026-08-29" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/tagliacozzo-aldo-cazzullo-francesco.html" rel="nofollow" data-apri-evento="tagliacozzo-aldo-cazzullo-francesco">
+                  <time class="evento__data" datetime="2026-08-29"><span class="evento__giorno">29</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Aldo Cazzullo - Francesco</span><span class="evento__meta">Tagliacozzo, cultura, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="scurcola-leo-gassmann" data-gruppo="altri" data-area="Scurcola Marsicana" data-fine="2026-08-29" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/scurcola-leo-gassmann.html" rel="nofollow" data-apri-evento="scurcola-leo-gassmann">
+                  <time class="evento__data" datetime="2026-08-29"><span class="evento__giorno">29</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Leo Gassmann</span><span class="evento__meta">Scurcola Marsicana, musica, sabato</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="san-benedetto-marsi-festa-santa-maria-2026" data-gruppo="altri" data-area="San Benedetto dei Marsi" data-fine="2026-08-30" hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/san-benedetto-marsi-festa-santa-maria-2026.html" rel="nofollow" data-apri-evento="san-benedetto-marsi-festa-santa-maria-2026">
+                  <time class="evento__data" datetime="2026-08-29"><span class="evento__giorno">29</span><span class="evento__mese">ago</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Festa di Santa Maria Goretti</span><span class="evento__meta">San Benedetto dei Marsi, segnalazione, fino al 30 ago</span></span>
+                </a>
+              </li>
+              <li class="evento" data-id="trasacco-sal-da-vinci" data-gruppo="altri" data-area="Trasacco" data-fine="2026-09-01" data-evidenza hidden>
+                <a class="evento__riga" href="https://myavezzano.vercel.app/eventi/trasacco-sal-da-vinci.html" rel="nofollow" data-apri-evento="trasacco-sal-da-vinci">
+                  <time class="evento__data" datetime="2026-09-01"><span class="evento__giorno">1</span><span class="evento__mese">set</span></time>
+                  <span class="evento__corpo"><span class="evento__titolo">Sal Da Vinci</span><span class="evento__meta">Trasacco, musica, martedì</span></span>
+                </a>
+              </li>
+          <!-- dati:eventi:fine -->
+        </ol>
+        <button type="button" class="azione azione--contorno" data-altri-eventi hidden>Mostra altri appuntamenti</button>
+        <p class="fonte">Fonte: calendario di MyAvezzano (<code>events-data.js</code>). Le schede complete si aprono sul sito pubblicato.</p>
+      </div>
+    </section>
+
+    <!-- ======================= Notizie (da collegare) ======================= -->
+    <section class="sezione sezione--notizie" id="notizie" aria-labelledby="titolo-notizie" data-sezione="notizie">
+      <div class="sezione__dentro">
+        <header class="sezione__testa">
+          <h2 id="titolo-notizie" class="sezione__titolo">Notizie</h2>
+          <p class="sezione__lead">Il repository non ha ancora una fonte di notizie. Questo è lo spazio che le ospiterà: nessun titolo qui sotto è reale.</p>
+        </header>
+        <ul class="notizie-vuote" aria-label="Segnaposto delle notizie">
+          <li><span class="segnaposto">Contenuto da collegare</span><span class="notizie-vuote__riga notizie-vuote__riga--lunga"></span><span class="notizie-vuote__riga"></span></li>
+          <li><span class="segnaposto">Contenuto da collegare</span><span class="notizie-vuote__riga notizie-vuote__riga--lunga"></span><span class="notizie-vuote__riga"></span></li>
+        </ul>
+        <p class="sezione__nota">Per attivarla serve una fonte verificata (redazione, comunicati dei Comuni o feed autorizzati) con titolo, luogo, data e categoria.</p>
+      </div>
+    </section>
+
+    <!-- ======================= Servizi ======================= -->
+    <section class="sezione sezione--servizi" id="servizi" aria-labelledby="titolo-servizi" data-sezione="servizi">
+      <div class="sezione__dentro">
+        <header class="sezione__testa">
+          <h2 id="titolo-servizi" class="sezione__titolo">Servizi e indirizzi</h2>
+          <p class="sezione__lead">I luoghi con indirizzo vengono dai dati di MyAvezzano; "Mappa" apre una ricerca su OpenStreetMap. Le altre voci sono pronte ma ancora da collegare a fonti ufficiali.</p>
+        </header>
+        <h3 class="gruppo__titolo" id="gruppo-spettacoli">Spettacoli e biglietti</h3>
+        <ul class="gruppo" aria-labelledby="gruppo-spettacoli">
+          <li><a class="voce" href="https://www.openstreetmap.org/search?query=Libreria%20Ubik%20Avezzano" rel="nofollow"><svg class="voce__icona" aria-hidden="true"><use href="#i-biglietto" /></svg><span class="voce__testo"><span class="voce__nome">Libreria Ubik</span><span class="voce__dettaglio">Prevendite e informazioni sugli eventi. Corso della Libertà, Avezzano</span></span><span class="voce__azione">Mappa<svg aria-hidden="true"><use href="#i-esterno" /></svg></span></a></li>
+          <li><a class="voce" href="https://www.openstreetmap.org/search?query=Castello%20Orsini%20Avezzano" rel="nofollow"><svg class="voce__icona" aria-hidden="true"><use href="#i-arco" /></svg><span class="voce__testo"><span class="voce__nome">Castello Orsini</span><span class="voce__dettaglio">Giardino per cabaret, teatro contemporaneo e appuntamenti culturali. Piazza Castello, Avezzano</span></span><span class="voce__azione">Mappa<svg aria-hidden="true"><use href="#i-esterno" /></svg></span></a></li>
+          <li><a class="voce" href="https://www.openstreetmap.org/search?query=Teatro%20dei%20Marsi%20Avezzano" rel="nofollow"><svg class="voce__icona" aria-hidden="true"><use href="#i-arco" /></svg><span class="voce__testo"><span class="voce__nome">Teatro dei Marsi</span><span class="voce__dettaglio">Sede alternativa indicata per gli spettacoli in caso di maltempo. Avezzano</span></span><span class="voce__azione">Mappa<svg aria-hidden="true"><use href="#i-esterno" /></svg></span></a></li>
+          <li><a class="voce" href="https://www.openstreetmap.org/search?query=Anfiteatro%20romano%20Alba%20Fucens" rel="nofollow"><svg class="voce__icona" aria-hidden="true"><use href="#i-arco" /></svg><span class="voce__testo"><span class="voce__nome">Anfiteatro romano di Alba Fucens</span><span class="voce__dettaglio">Musica, teatro classico e spettacoli estivi. Alba Fucens, Massa d'Albe</span></span><span class="voce__azione">Mappa<svg aria-hidden="true"><use href="#i-esterno" /></svg></span></a></li>
+        </ul>
+        <h3 class="gruppo__titolo" id="gruppo-utili">Utili, da collegare</h3>
+        <ul class="gruppo gruppo--da-collegare" aria-labelledby="gruppo-utili">
+          <li><span class="voce" aria-disabled="true"><svg class="voce__icona" aria-hidden="true"><use href="#i-farmacia" /></svg><span class="voce__testo"><span class="voce__nome">Farmacie di turno</span><span class="voce__dettaglio">Turni e orari da una fonte ufficiale</span></span><span class="segnaposto">Da collegare</span></span></li>
+          <li><span class="voce" aria-disabled="true"><svg class="voce__icona" aria-hidden="true"><use href="#i-telefono" /></svg><span class="voce__testo"><span class="voce__nome">Numeri utili</span><span class="voce__dettaglio">Emergenze, guardia medica, uffici pubblici</span></span><span class="segnaposto">Da collegare</span></span></li>
+          <li><span class="voce" aria-disabled="true"><svg class="voce__icona" aria-hidden="true"><use href="#i-bus" /></svg><span class="voce__testo"><span class="voce__nome">Treni e autobus</span><span class="voce__dettaglio">Orari e fermate verso i paesi della Marsica</span></span><span class="segnaposto">Da collegare</span></span></li>
+          <li><span class="voce" aria-disabled="true"><svg class="voce__icona" aria-hidden="true"><use href="#i-parcheggio" /></svg><span class="voce__testo"><span class="voce__nome">Parcheggi</span><span class="voce__dettaglio">Aree di sosta vicino al centro</span></span><span class="segnaposto">Da collegare</span></span></li>
+          <li><span class="voce" aria-disabled="true"><svg class="voce__icona" aria-hidden="true"><use href="#i-municipio" /></svg><span class="voce__testo"><span class="voce__nome">Uffici comunali</span><span class="voce__dettaglio">Sportelli, orari e contatti</span></span><span class="segnaposto">Da collegare</span></span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="piede" id="crediti">
+    <div class="piede__dentro">
+      <p class="piede__marchio">MyAvezzano</p>
+      <p>Progetto indipendente, non affiliato al Comune di Avezzano.</p>
+      <p class="piede__anteprima"><strong>Anteprima di design v2, non è il sito live.</strong> Nessun dato viene inviato: la ricerca lavora solo sui contenuti di questa pagina. <a href="https://myavezzano.vercel.app/">Torna al sito pubblicato</a></p>
+      <p class="piede__app" data-stato-app>Su iPhone puoi aggiungerla alla schermata Home da Safari: Condividi, poi "Aggiungi alla schermata Home".</p>
+
+      <h2 class="piede__titolo">Crediti e licenze</h2>
+      <ul class="piede__crediti">
+        <li><strong>Avezzano e la Madonna di Pietraquaria foto aerea 6 maggio 2014</strong>, Giulio Bertolaccini. <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" rel="nofollow license">CC BY-SA 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Avezzano_e_la_Madonna_di_Pietraquaria_foto_aerea_6_maggio_2014.JPG" rel="nofollow">Wikimedia Commons</a>. Ritaglio quadrato, ridimensionamento, conversione.</li>
+        <li><strong>Avezzano foto aerea 6 maggio 2014</strong>, Giulio Bertolaccini. <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" rel="nofollow license">CC BY-SA 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Avezzano_foto_aerea_6_maggio_2014.JPG" rel="nofollow">Wikimedia Commons</a>. Ritaglio quadrato e circolare, ridimensionamento, conversione.</li>
+        <li><strong>Cattedrale Avezzano</strong>, Valemdc77, 2016. <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" rel="nofollow license">CC BY-SA 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_Avezzano.jpg" rel="nofollow">Wikimedia Commons</a>. Ritagli verticale e 4:5 senza le installazioni ai lati, maschera ad arco, conversione.</li>
+        <li><strong>View Tagliacozzo</strong>, Marica Massaro, 2018. <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" rel="nofollow license">CC BY-SA 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:View_Tagliacozzo.jpg" rel="nofollow">Wikimedia Commons</a>. Ritagli verticale e 4:5, profilo dei tetti sul bordo, conversione.</li>
+        <li><strong>Celano - Castello Piccolomini</strong>, Sdijuno, 2023 (Wiki Loves Monuments). <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" rel="nofollow license">CC BY-SA 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Celano_-_Castello_Piccolomini.jpg" rel="nofollow">Wikimedia Commons</a>. Ritaglio 4:3, merli sul bordo, conversione.</li>
+      </ul>
+      <p>Le versioni adattate di immagini CC BY-SA si ridistribuiscono con la stessa licenza. Prima della messa online serve una verifica legale finale.</p>
+      <p>Quote e coordinate dei comuni: <a href="https://www.wikidata.org/" rel="nofollow">Wikidata</a> (CC0). Appuntamenti: calendario di MyAvezzano. Caratteri: Fraunces e Inter, <a href="https://openfontlicense.org/" rel="nofollow">SIL Open Font License 1.1</a>. Elenco completo in <a href="CREDITS.md">CREDITS.md</a>.</p>
+    </div>
+  </footer>
+
+  <nav class="schede" aria-label="Sezioni principali">
+    <a class="schede__voce" href="#volo" data-scheda="volo"><svg aria-hidden="true"><use href="#i-rotta" /></svg><span>Volo</span></a>
+    <a class="schede__voce" href="#eventi" data-scheda="eventi"><svg aria-hidden="true"><use href="#i-calendario" /></svg><span>Eventi</span></a>
+    <button type="button" class="schede__voce schede__hub" data-apri-foglio="foglio-hub" aria-haspopup="dialog" aria-controls="foglio-hub"><span class="schede__fontana"><svg aria-hidden="true"><use href="#i-anelli" /></svg></span><span>Cerca</span></button>
+    <a class="schede__voce" href="#notizie" data-scheda="notizie"><svg aria-hidden="true"><use href="#i-notizie" /></svg><span>Notizie</span></a>
+    <a class="schede__voce" href="#servizi" data-scheda="servizi"><svg aria-hidden="true"><use href="#i-servizi" /></svg><span>Servizi</span></a>
+  </nav>
+
+  <dialog class="foglio-modale" id="foglio-hub" aria-labelledby="titolo-hub">
+    <div class="foglio-modale__testa" data-trascina>
+      <span class="foglio__maniglia" aria-hidden="true"></span>
+      <h2 id="titolo-hub" class="foglio-modale__titolo">La Marsica dalla piazza</h2>
+      <button type="button" class="tasto-chiudi" data-chiudi-foglio><svg aria-hidden="true"><use href="#i-chiudi" /></svg><span class="nascosto">Chiudi</span></button>
+    </div>
+    <div class="foglio-modale__corpo">
+      <form class="ricerca" role="search" data-ricerca>
+        <label class="ricerca__etichetta" for="campo-ricerca">Cerca un evento, un paese o un servizio</label>
+        <div class="ricerca__campo">
+          <svg aria-hidden="true"><use href="#i-cerca" /></svg>
+          <input id="campo-ricerca" name="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="Es. Tagliacozzo, teatro, concerto">
+        </div>
+        <p class="ricerca__nota">Lavora solo sui contenuti di questa anteprima e non invia dati.</p>
+        <ul class="risultati" data-risultati aria-live="polite"></ul>
+      </form>
+      <figure class="hub-mappa">
+        <!-- dati:hub-mappa:inizio -->
+            <svg class="hub-mappa__svg" viewBox="-170 -170 340 340" aria-hidden="true" focusable="false">
+              <path class="hub-mappa__assi" d="M0-165V165M-165 0H165" />
+              <circle r="30.0" class="hub-mappa__anello" />
+              <circle r="60.0" class="hub-mappa__anello hub-mappa__anello--forte" />
+              <circle r="90.0" class="hub-mappa__anello" />
+              <circle r="120.0" class="hub-mappa__anello hub-mappa__anello--forte" />
+              <circle r="150.0" class="hub-mappa__anello" />
+              <text x="24.2" y="31.2" class="hub-mappa__km">10 km</text>
+              <text x="66.6" y="73.6" class="hub-mappa__km">30 km</text>
+              <text x="109.1" y="116.1" class="hub-mappa__km">50 km</text>
+              <g class="hub-mappa__paese" transform="translate(-3.7 -14.6)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(-21.4 -9.7)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(10.5 24.7)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(-22.6 15.1)"><circle r="3" /></g>
+              <g class="hub-mappa__paese hub-mappa__paese--tappa" transform="translate(30.1 -16.4)"><circle r="5.5" /><text x="10" y="4" text-anchor="start">Celano</text></g>
+              <g class="hub-mappa__paese" transform="translate(27.0 25.8)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(40.8 -15.4)"><circle r="3" /></g>
+              <g class="hub-mappa__paese hub-mappa__paese--tappa" transform="translate(-42.5 -11.4)"><circle r="5.5" /><text x="-10" y="4" text-anchor="end">Tagliacozzo</text></g>
+              <g class="hub-mappa__paese" transform="translate(49.0 9.2)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(57.7 2.9)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(54.7 26.3)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(65.6 25.4)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(-47.7 -55.0)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(64.9 33.4)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(75.0 12.2)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(-83.6 -21.4)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(82.5 37.6)"><circle r="3" /></g>
+              <g class="hub-mappa__paese" transform="translate(90.4 76.6)"><circle r="3" /></g>
+              <g class="hub-mappa__centro"><circle r="9" /><circle r="3.5" /></g>
+              <text class="hub-mappa__nord" y="-156" x="5">N</text>
+            </svg>
+        <!-- dati:hub-mappa:fine -->
+        <figcaption>Anelli ogni 10 km dal centro di Piazza Risorgimento; i punti sono i comuni del calendario nella loro direzione reale. Coordinate: Wikidata.</figcaption>
+      </figure>
+      <h3 class="foglio-modale__sottotitolo">Comuni nel calendario</h3>
+      <ul class="paesi">
+        <!-- dati:hub-paesi:inizio -->
+              <li><button type="button" class="paese" data-vai-area="Avezzano"><span class="paese__nome">Avezzano</span><span class="paese__dato">qui</span><span class="paese__n">21</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Alba Fucens"><span class="paese__nome">Alba Fucens</span><span class="paese__dato">5,0 km, nord</span><span class="paese__n">17</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Scurcola Marsicana"><span class="paese__nome">Scurcola Marsicana</span><span class="paese__dato">7,8 km, nord-ovest</span><span class="paese__n">5</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Luco dei Marsi"><span class="paese__nome">Luco dei Marsi</span><span class="paese__dato">8,9 km, sud-est</span><span class="paese__n">2</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Castellafiume"><span class="paese__nome">Castellafiume</span><span class="paese__dato">9,0 km, sud-ovest</span><span class="paese__n">1</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Celano"><span class="paese__nome">Celano</span><span class="paese__dato">11,4 km, nord-est</span><span class="paese__n">2</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Trasacco"><span class="paese__nome">Trasacco</span><span class="paese__dato">12,5 km, sud-est</span><span class="paese__n">2</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Aielli"><span class="paese__nome">Aielli</span><span class="paese__dato">14,5 km, est</span><span class="paese__n">1</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Tagliacozzo"><span class="paese__nome">Tagliacozzo</span><span class="paese__dato">14,7 km, ovest</span><span class="paese__n">24</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="San Benedetto dei Marsi"><span class="paese__nome">San Benedetto dei Marsi</span><span class="paese__dato">16,6 km, est</span><span class="paese__n">1</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Pescina"><span class="paese__nome">Pescina</span><span class="paese__dato">19,2 km, est</span><span class="paese__n">6</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Ortucchio"><span class="paese__nome">Ortucchio</span><span class="paese__dato">20,2 km, sud-est</span><span class="paese__n">2</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Gioia dei Marsi"><span class="paese__nome">Gioia dei Marsi</span><span class="paese__dato">23,5 km, est</span><span class="paese__n">4</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Borgorose"><span class="paese__nome">Borgorose</span><span class="paese__dato">24,3 km, nord-ovest</span><span class="paese__n">1</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Lecce nei Marsi"><span class="paese__nome">Lecce nei Marsi</span><span class="paese__dato">24,3 km, sud-est</span><span class="paese__n">1</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Ortona dei Marsi"><span class="paese__nome">Ortona dei Marsi</span><span class="paese__dato">25,3 km, est</span><span class="paese__n">1</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Carsoli"><span class="paese__nome">Carsoli</span><span class="paese__dato">28,8 km, ovest</span><span class="paese__n">2</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Bisegna"><span class="paese__nome">Bisegna</span><span class="paese__dato">30,2 km, sud-est</span><span class="paese__n">1</span></button></li>
+              <li><button type="button" class="paese" data-vai-area="Pescasseroli"><span class="paese__nome">Pescasseroli</span><span class="paese__dato">39,5 km, sud-est</span><span class="paese__n">1</span></button></li>
+        <!-- dati:hub-paesi:fine -->
+      </ul>
+    </div>
+  </dialog>
+
+  <dialog class="foglio-modale foglio-modale--evento" id="foglio-evento" aria-labelledby="titolo-evento">
+    <div class="foglio-modale__testa" data-trascina>
+      <span class="foglio__maniglia" aria-hidden="true"></span>
+      <p class="foglio-modale__titolo foglio-modale__titolo--piccolo" data-evento-quando></p>
+      <button type="button" class="tasto-chiudi" data-chiudi-foglio><svg aria-hidden="true"><use href="#i-chiudi" /></svg><span class="nascosto">Chiudi</span></button>
+    </div>
+    <div class="foglio-modale__corpo">
+      <h2 id="titolo-evento" class="evento-dettaglio__titolo" data-evento-titolo></h2>
+      <p class="evento-dettaglio__stato" data-evento-stato hidden>Appuntamento concluso: resta in archivio.</p>
+      <dl class="evento-dettaglio__dati" data-evento-dati></dl>
+      <p class="evento-dettaglio__testo" data-evento-testo></p>
+      <a class="azione" data-evento-link href="https://myavezzano.vercel.app/" target="_blank" rel="noopener nofollow">Apri la scheda sul sito pubblicato<svg aria-hidden="true"><use href="#i-esterno" /></svg></a>
+    </div>
+  </dialog>
+
+  <div class="avviso-aggiornamento" data-aggiornamento hidden role="status">
+    <p>È pronta una versione aggiornata dell'anteprima.</p>
+    <button type="button" class="azione azione--piccola" data-applica-aggiornamento>Aggiorna</button>
+  </div>
+
+  <!-- dati:eventi-json:inizio -->
+    <script type="application/json" id="dati-eventi">{"oggi_generazione":"2026-12-18","archivio":true,"live":"https://myavezzano.vercel.app","eventi":[{"id":"carsoli-giardino-estivo","titolo":"Giardino Estivo Comune di Carsoli","data":"2026-06-22","fine":"2026-08-14","ora":"08:00-13:00","luogo":"Carsoli","area":"Carsoli","categoria":"Famiglie","dettaglio":"Centro estivo comunale dal lunedi al venerdi.","prezzo":"Iscrizioni comunali","evidenza":false},{"id":"trasacco-centri-estivi","titolo":"Centri Estivi e Giardino Estivo Inclusivo","data":"2026-06-22","fine":"2026-08-21","ora":"Date variabili","luogo":"Trasacco","area":"Trasacco","categoria":"Famiglie","dettaglio":"Attività estive per minori sostenute dal Comune con contributi e voucher.","prezzo":"Iscrizioni comunali","evidenza":false},{"id":"patata-fucino-atleta-moderno","titolo":"Il valore della Patata del Fucino IGP per l'atleta moderno","data":"2026-06-24","fine":null,"ora":"10:00","luogo":"Pinguino Village, Avezzano","area":"Avezzano","categoria":"Incontro","dettaglio":"Convegno su alimentazione, sport, innovazione e territorio, con riconoscimenti agli atleti della Pinguino Nuoto.","prezzo":"Ingresso libero","evidenza":false},{"id":"street-green-fest","titolo":"Street Green Fest","data":"2026-06-24","fine":null,"ora":"16:00-20:00","luogo":"Piazza Torlonia, Avezzano","area":"Avezzano","categoria":"Ambiente","dettaglio":"Evento urbano gratuito sull'economia circolare: laboratori, animazione, info-point, social game e lo spettacolo Alice oltre lo spreco alle 18:30.","prezzo":"Ingresso gratuito","evidenza":false},{"id":"just-music-saggi-2026","titolo":"Saggi Just Music Avezzano","data":"2026-06-24","fine":"2026-06-25","ora":"Orario da confermare","luogo":"Avezzano - sede da confermare","area":"Avezzano","categoria":"Musica","dettaglio":"Due giornate dedicate agli allievi dell'associazione Just Music. Sede e orari saranno aggiornati appena pubblicati dagli organizzatori.","prezzo":"Dettagli in aggiornamento","evidenza":false},{"id":"musicomania-giardino-musica","titolo":"Nel giardino della Musica","data":"2026-06-26","fine":null,"ora":"17:00","luogo":"Castello Orsini-Colonna, Avezzano","area":"Avezzano","categoria":"Musica","dettaglio":"Spettacolo di fine corso dei più piccoli della scuola Musicomania.","prezzo":"Ingresso libero","evidenza":false},{"id":"musicomania-canzonissima","titolo":"Canzonissima, dal '58 al '75","data":"2026-06-26","fine":null,"ora":"21:00","luogo":"Castello Orsini-Colonna, Avezzano","area":"Avezzano","categoria":"Musica","dettaglio":"Concerto-spettacolo serale di fine anno accademico, presentato da Luca Di Nicola.","prezzo":"Ingresso libero","evidenza":false},{"id":"fai-parco-torlonia","titolo":"Visite guidate FAI al Parco Torlonia","data":"2026-06-27","fine":null,"ora":"10:30 e 11:30","luogo":"Parco Torlonia - ingresso via Roma 2/B","area":"Avezzano","categoria":"Cultura","dettaglio":"Due turni di visita nell'ambito della Stracittadina. Prenotazione entro il 26 giugno.","prezzo":"Contributo FAI 3 euro","evidenza":false},{"id":"school-of-rock-2026","titolo":"School of Rock 2026","data":"2026-06-27","fine":null,"ora":"21:00","luogo":"Pinguino Village","area":"Avezzano","categoria":"Musica","dettaglio":"La notte rock dell'estate con Walter Cianciusi, Andrea Di Pietro ed Enrico Cianciusi.","prezzo":"Prevendita disponibile","evidenza":false},{"id":"stracittadina-avezzano","titolo":"XIII Stracittadina di Avezzano","data":"2026-06-28","fine":null,"ora":"19:00","luogo":"Partenza da Piazza Risorgimento","area":"Avezzano","categoria":"Sport","dettaglio":"Trofeo Nazionale Libertas M/F: gara competitiva di 10,3 km, prova non competitiva di 6,9 km e passeggiata aperta a tutti di 3,45 km.","prezzo":"Libertas e FIDAL","evidenza":false},{"id":"abruzzo-gran-tour","titolo":"Abruzzo Gran Tour 2026 / Circuito di Avezzano","data":"2026-06-30","fine":"2026-07-05","ora":"Orari vari","luogo":"Abruzzo, con tappa ad Avezzano","area":"Avezzano","categoria":"Motori","dettaglio":"Manifestazione internazionale per auto d'epoca. Sabato 4 luglio Avezzano ospita il concorso d'eleganza Pietro Di Lorenzo.","prezzo":"30 giugno-5 luglio","evidenza":false},{"id":"musica-antiqua-latina","titolo":"Ensemble Musica Antiqua Latina","data":"2026-07-01","fine":null,"ora":"Orario da confermare","luogo":"Anfiteatro Romano di Alba Fucens","area":"Alba Fucens","categoria":"Musica","dettaglio":"Apertura del programma Festiv'Alba 2026 nella cornice archeologica dell'Anfiteatro Romano.","prezzo":"Festiv'Alba 2026","evidenza":false},{"id":"brava-bravissima","titolo":"Brava, bravissima... anche meno","data":"2026-07-03","fine":null,"ora":"21:00","luogo":"Giardino del Castello Orsini","area":"Avezzano","categoria":"Teatro","dettaglio":"Spettacolo della rassegna Dal Tramonto all'Alba OFF.","prezzo":"15/22 euro","evidenza":false},{"id":"scurcola-magia-90","titolo":"Magia 90","data":"2026-07-04","fine":null,"ora":"22:00","luogo":"Scurcola Marsicana","area":"Scurcola Marsicana","categoria":"Musica","dettaglio":"Evento gratuito estivo indicato per Scurcola Marsicana.","prezzo":"Ingresso gratuito","evidenza":false},{"id":"colomba-elefante","titolo":"La colomba e l'elefante","data":"2026-07-05","fine":null,"ora":"21:00","luogo":"Giardino del Castello Orsini","area":"Avezzano","categoria":"Teatro","dettaglio":"Teatro nel giardino del Castello Orsini per Dal Tramonto all'Alba OFF.","prezzo":"15/22 euro","evidenza":false},{"id":"de-profundis","titolo":"De Profundis","data":"2026-07-08","fine":null,"ora":"18:00","luogo":"Castello Borgo Medievale, Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Appuntamento della rassegna nel borgo medievale di Alba Fucens, Massa d'Albe.","prezzo":"10 euro","evidenza":false},{"id":"dopo-cristo","titolo":"Dopo Cristo","data":"2026-07-09","fine":null,"ora":"21:00","luogo":"Giardino del Castello Orsini","area":"Avezzano","categoria":"Teatro","dettaglio":"Monologo comico di Tiziano La Bella nella rassegna Dal Tramonto all'Alba OFF.","prezzo":"15/22 euro","evidenza":false},{"id":"pezzi","titolo":"Pezzi","data":"2026-07-10","fine":null,"ora":"21:00","luogo":"Giardino del Castello Orsini","area":"Avezzano","categoria":"Teatro","dettaglio":"Spettacolo teatrale nel giardino del Castello Orsini.","prezzo":"15/22 euro","evidenza":false},{"id":"mixology-beer-competition-tagliacozzo-2026","titolo":"Mixology Beer Competition 2026","data":"2026-07-11","fine":null,"ora":"Orario da verificare","luogo":"Tagliacozzo","area":"Tagliacozzo","categoria":"Segnalazione","dettaglio":"Evento birra segnalato da fonte di settore: competizione dedicata a mixology e birra. Inserito tra le segnalazioni locali per non perdere feste, sagre e serate fuori dai cartelloni principali.","prezzo":"Da verificare","evidenza":false},{"id":"nando-citarella","titolo":"Nando Citarella e i Tamburi del Vesuvio","data":"2026-07-12","fine":null,"ora":"21:00","luogo":"Giardino del Castello Orsini","area":"Avezzano","categoria":"Musica","dettaglio":"Concerto della rassegna Dal Tramonto all'Alba OFF.","prezzo":"15/22 euro","evidenza":false},{"id":"lievito-madre","titolo":"Lievito Madre","data":"2026-07-17","fine":null,"ora":"18:00","luogo":"Castello Borgo Medievale, Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Spettacolo nel borgo medievale di Alba Fucens, Massa d'Albe.","prezzo":"10 euro","evidenza":false},{"id":"scurcola-laudato-si","titolo":"Laudato Si'","data":"2026-07-17","fine":null,"ora":"21:15","luogo":"SS. Trinita, Scurcola Marsicana","area":"Scurcola Marsicana","categoria":"Musica","dettaglio":"Tappa Festiv'Alba 2026 a Scurcola Marsicana.","prezzo":"Festiv'Alba 2026","evidenza":false},{"id":"processo-ombra-asino","titolo":"Processo per l'ombra di un asino","data":"2026-07-19","fine":null,"ora":"18:00","luogo":"Castello Borgo Medievale, Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Appuntamento teatrale nel borgo medievale di Alba Fucens.","prezzo":"10 euro","evidenza":false},{"id":"io-mimmo-m","titolo":"Io Mimmo M - Omaggio a Modugno","data":"2026-07-23","fine":null,"ora":"21:00","luogo":"Giardino del Castello Orsini","area":"Avezzano","categoria":"Musica","dettaglio":"Omaggio musicale a Domenico Modugno.","prezzo":"15/22 euro","evidenza":false},{"id":"ulisse-donne","titolo":"Ulisse e le donne","data":"2026-07-24","fine":null,"ora":"21:00","luogo":"Giardino del Castello Orsini","area":"Avezzano","categoria":"Teatro","dettaglio":"Spettacolo teatrale della rassegna estiva al Castello Orsini.","prezzo":"15/22 euro","evidenza":false},{"id":"bb-day-borgorose-2026","titolo":"BB Day 2026","data":"2026-07-24","fine":"2026-07-26","ora":"Orari in aggiornamento","luogo":"Villa Comunale, Borgorose (RI)","area":"Borgorose","categoria":"Musica","dettaglio":"Tre giorni dedicati alla birra artigianale: spine di birrifici italiani ed esteri, street food, prodotti del territorio, laboratori di degustazione e concerti dal vivo. Da Avezzano circa 25 km via A24, uscita Valle del Salto.","prezzo":"Programma in aggiornamento","evidenza":true},{"id":"requeen","titolo":"ReQueen","data":"2026-07-25","fine":null,"ora":"21:00","luogo":"Giardino del Castello Orsini","area":"Avezzano","categoria":"Musica","dettaglio":"Tribute concert dedicato ai Queen.","prezzo":"15/22 euro","evidenza":false},{"id":"malato-immaginario","titolo":"Il malato immaginario","data":"2026-07-26","fine":null,"ora":"21:00","luogo":"Giardino del Castello Orsini","area":"Avezzano","categoria":"Teatro","dettaglio":"Teatro classico nel giardino del Castello Orsini.","prezzo":"15/22 euro","evidenza":false},{"id":"scurcola-polimniae","titolo":"Polimniae","data":"2026-07-26","fine":null,"ora":"21:15","luogo":"Chiesa S. Antonio, Scurcola Marsicana","area":"Scurcola Marsicana","categoria":"Musica","dettaglio":"Tappa Festiv'Alba 2026 a Scurcola Marsicana.","prezzo":"Festiv'Alba 2026","evidenza":false},{"id":"casa-chiusa","titolo":"Casa chiusa. Ma non troppo","data":"2026-07-28","fine":null,"ora":"21:00","luogo":"Aia dei Musei, Avezzano","area":"Avezzano","categoria":"Teatro","dettaglio":"Spettacolo teatrale della rassegna Dal Tramonto all'Alba OFF.","prezzo":"15/22 euro","evidenza":false},{"id":"amarockriminale","titolo":"AmaROCKriminale","data":"2026-07-30","fine":null,"ora":"21:00","luogo":"Aia dei Musei, Avezzano","area":"Avezzano","categoria":"Musica","dettaglio":"Spettacolo musicale e teatrale all'Aia dei Musei.","prezzo":"15/22 euro","evidenza":false},{"id":"tagliacozzo-san-francesco-molinari","titolo":"Faccia a faccia con San Francesco","data":"2026-07-31","fine":null,"ora":"21:30","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Teatro","dettaglio":"Apertura del 42 Festival Internazionale di Mezza Estate con Simona Molinari, dedicata agli 800 anni di San Francesco.","prezzo":"Tagliacozzo Festival 2026","evidenza":false},{"id":"tagliacozzo-don-chisciotte","titolo":"Don Chisciotte","data":"2026-08-01","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Teatro","dettaglio":"Appuntamento del Festival Internazionale di Mezza Estate 2026.","prezzo":"Biglietteria festival","evidenza":false},{"id":"pescina-miele-parco-1","titolo":"Alla scoperta del miele del Parco Sirente Velino","data":"2026-08-01","fine":null,"ora":"Orario da confermare","luogo":"Pescina","area":"Pescina","categoria":"Territorio","dettaglio":"Appuntamento Divertilento online 2026 dedicato al miele e alle eccellenze del Parco Sirente Velino.","prezzo":"Dettagli in aggiornamento","evidenza":false},{"id":"ortucchio-rievocazione-trebbiatura-2026","titolo":"Rievocazione della Trebbiatura","data":"2026-08-01","fine":null,"ora":"Programma in aggiornamento","luogo":"Ortucchio","area":"Ortucchio","categoria":"Territorio","dettaglio":"Appuntamento di tradizione agricola e cultura rurale nel cuore del Fucino.","prezzo":"Ingresso libero","evidenza":false},{"id":"celano-sagra-patata-fucino-2026","titolo":"Sagra della Patata del Fucino IGP","data":"2026-08-01","fine":"2026-08-03","ora":"Programma in aggiornamento","luogo":"Celano","area":"Celano","categoria":"Gastronomia","dettaglio":"Tre giornate dedicate a uno dei prodotti simbolo del territorio fucense, con gastronomia e appuntamenti locali.","prezzo":"Evento gastronomico","evidenza":false},{"id":"gioia-sagra-cinghiale-2026","titolo":"Sagra del Cinghiale","data":"2026-08-01","fine":null,"ora":"Serata","luogo":"Gioia dei Marsi","area":"Gioia dei Marsi","categoria":"Gastronomia","dettaglio":"Sagra estiva con prodotti tipici e cucina locale, utile per chi cerca appuntamenti gastronomici nel weekend.","prezzo":"Evento gastronomico","evidenza":false},{"id":"unico-grande-amore","titolo":"Unico grande amore","data":"2026-08-02","fine":null,"ora":"06:00","luogo":"Castello Borgo Medievale, Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Spettacolo all'alba nel borgo medievale di Alba Fucens.","prezzo":"10 euro","evidenza":false},{"id":"tagliacozzo-biancaneve","titolo":"Biancaneve e i sette nani","data":"2026-08-02","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Teatro","dettaglio":"Spettacolo per il 42 Festival Internazionale di Mezza Estate.","prezzo":"Biglietteria festival","evidenza":false},{"id":"fratello-sole-sorella-luna","titolo":"Fratello Sole, Sorella Luna","data":"2026-08-02","fine":null,"ora":"Orario da confermare","luogo":"Anfiteatro Romano di Alba Fucens","area":"Alba Fucens","categoria":"Musica","dettaglio":"Commedia musicale inserita nella decima edizione di Festiv'Alba.","prezzo":"Festiv'Alba 2026","evidenza":false},{"id":"io-e-vito","titolo":"Io e Vito","data":"2026-08-03","fine":null,"ora":"18:00","luogo":"Castello Borgo Medievale, Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Appuntamento della rassegna nel borgo medievale di Alba Fucens.","prezzo":"10 euro","evidenza":false},{"id":"tagliacozzo-verdi-125","titolo":"Verdi 125 - Omaggio al genio di Busseto","data":"2026-08-03","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Omaggio musicale a Giuseppe Verdi nel calendario Tagliacozzo Festival 2026.","prezzo":"Biglietteria festival","evidenza":false},{"id":"truculentus-plauto","titolo":"Truculentus di Plauto","data":"2026-08-03","fine":null,"ora":"Orario da confermare","luogo":"Anfiteatro Romano di Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Classico di Plauto nel programma Festiv'Alba 2026.","prezzo":"Festiv'Alba 2026","evidenza":false},{"id":"nebbie-nord","titolo":"Le nebbie del Nord","data":"2026-08-04","fine":null,"ora":"18:00","luogo":"Castello Borgo Medievale, Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Spettacolo nel borgo medievale di Alba Fucens.","prezzo":"10 euro","evidenza":false},{"id":"tagliacozzo-bachanale","titolo":"Bachanale","data":"2026-08-04","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Serata musicale del Festival Internazionale di Mezza Estate.","prezzo":"Biglietteria festival","evidenza":false},{"id":"tagliacozzo-beethoven-5","titolo":"Beethoven 5","data":"2026-08-05","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Concerto nel programma ufficiale del Tagliacozzo Festival.","prezzo":"Biglietteria festival","evidenza":false},{"id":"supplici-moni-ovadia","titolo":"Le Supplici","data":"2026-08-05","fine":null,"ora":"Orario da confermare","luogo":"Anfiteatro Romano di Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Spettacolo da Eschilo, di e con Moni Ovadia, per Festiv'Alba 2026.","prezzo":"Festiv'Alba 2026","evidenza":false},{"id":"gioia-casali-aschi-festa-2026","titolo":"Festa Patronale ai Casali d'Aschi","data":"2026-08-05","fine":"2026-08-06","ora":"Programma in aggiornamento","luogo":"Casali d'Aschi, Gioia dei Marsi","area":"Gioia dei Marsi","categoria":"Segnalazione","dettaglio":"Due giornate di festa patronale nei Casali d'Aschi, con programma locale in aggiornamento.","prezzo":"Ingresso libero","evidenza":false},{"id":"cene-rap-pola","titolo":"Cene Rap Pola","data":"2026-08-06","fine":null,"ora":"18:00","luogo":"Castello Borgo Medievale, Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Appuntamento della rassegna nel borgo medievale di Alba Fucens.","prezzo":"10 euro","evidenza":false},{"id":"tagliacozzo-duke-ellington","titolo":"Duke Ellington","data":"2026-08-06","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Appuntamento dedicato a Duke Ellington per il Festival Internazionale di Mezza Estate.","prezzo":"Biglietteria festival","evidenza":false},{"id":"tagliacozzo-antonino","titolo":"Antonino - La voce che resta","data":"2026-08-07","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Concerto nel cartellone Tagliacozzo Festival 2026.","prezzo":"Biglietteria festival","evidenza":true},{"id":"antigone-teatro-guerra","titolo":"Antigone - cronache di un teatro di guerra","data":"2026-08-07","fine":null,"ora":"Orario da confermare","luogo":"Anfiteatro Romano di Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Rilettura di Antigone nel cartellone Festiv'Alba 2026.","prezzo":"Festiv'Alba 2026","evidenza":false},{"id":"tagliacozzo-beppe-barra","titolo":"Beppe Barra - Napoli, l'anima e il suono","data":"2026-08-08","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Serata del Festival Internazionale di Mezza Estate dedicata alla tradizione napoletana.","prezzo":"Biglietteria festival","evidenza":false},{"id":"pescina-miele-parco-2","titolo":"Alla scoperta del miele del Parco Sirente Velino","data":"2026-08-08","fine":null,"ora":"Orario da confermare","luogo":"Pescina","area":"Pescina","categoria":"Territorio","dettaglio":"Appuntamento Divertilento online 2026 dedicato al miele e al territorio.","prezzo":"Dettagli in aggiornamento","evidenza":false},{"id":"aielli-santi-patroni-2026","titolo":"Festeggiamenti dei Santi Patroni","data":"2026-08-08","fine":"2026-08-30","ora":"Programma in aggiornamento","luogo":"Aielli","area":"Aielli","categoria":"Segnalazione","dettaglio":"Cartellone patronale estivo del borgo di Aielli, con appuntamenti distribuiti nel mese di agosto.","prezzo":"Programma comunale","evidenza":false},{"id":"castellafiume-karaoke-regionale-2026","titolo":"Finale Regionale Karaoke Abruzzo","data":"2026-08-08","fine":null,"ora":"Serata","luogo":"Piazza Matteotti, Castellafiume","area":"Castellafiume","categoria":"Musica","dettaglio":"Finale regionale dedicata al karaoke, pensata per una serata musicale leggera e popolare in piazza.","prezzo":"Ingresso libero","evidenza":false},{"id":"ortucchio-sagra-ranocchia-2026","titolo":"Gran Sagra della Ranocchia","data":"2026-08-08","fine":null,"ora":"Serata","luogo":"Ortucchio","area":"Ortucchio","categoria":"Gastronomia","dettaglio":"Sagra gastronomica del Fucino, da proporre tra gli eventi vicino ad Avezzano.","prezzo":"Evento gastronomico","evidenza":false},{"id":"lecce-marsi-notte-bianca-2026","titolo":"Notte Bianca","data":"2026-08-08","fine":null,"ora":"Serata","luogo":"Centro cittadino, Lecce nei Marsi","area":"Lecce nei Marsi","categoria":"Segnalazione","dettaglio":"Serata estiva diffusa nel centro cittadino, da tenere in evidenza per chi cerca cosa fare nei comuni limitrofi.","prezzo":"Ingresso libero","evidenza":false},{"id":"tagliacozzo-napulammore","titolo":"Napulammore","data":"2026-08-09","fine":null,"ora":"12:00","luogo":"Faggeta di Marsia, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Appuntamento diurno del Tagliacozzo Festival nella Faggeta di Marsia.","prezzo":"Biglietteria festival","evidenza":false},{"id":"tagliacozzo-caccamo-battiato","titolo":"Giovanni Caccamo - Omaggio a Battiato","data":"2026-08-09","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Omaggio musicale a Franco Battiato nel cartellone del festival.","prezzo":"Biglietteria festival","evidenza":false},{"id":"lastronza","titolo":"LaStronza","data":"2026-08-10","fine":null,"ora":"18:00","luogo":"Castello Borgo Medievale, Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Spettacolo nel borgo medievale di Alba Fucens.","prezzo":"10 euro","evidenza":false},{"id":"tagliacozzo-stars-pop-rock","titolo":"Stars - A Pop Rock Celebration","data":"2026-08-10","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Celebrazione pop rock nel programma del Festival Internazionale di Mezza Estate.","prezzo":"Biglietteria festival","evidenza":false},{"id":"gioia-sagra-sagna-2026","titolo":"Sagra della Sagna Gioiese","data":"2026-08-10","fine":null,"ora":"Serata","luogo":"Gioia dei Marsi","area":"Gioia dei Marsi","categoria":"Gastronomia","dettaglio":"Sagra di tradizione locale con cucina tipica, musica e convivialità estiva.","prezzo":"Evento gastronomico","evidenza":false},{"id":"tagliacozzo-cinema-paradise","titolo":"Cinema Paradise","data":"2026-08-11","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Serata del Tagliacozzo Festival ispirata alle atmosfere del cinema.","prezzo":"Biglietteria festival","evidenza":false},{"id":"tagliacozzo-rita-pavone","titolo":"Rita Pavone","data":"2026-08-12","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Concerto di Rita Pavone nel programma ufficiale del festival.","prezzo":"Biglietteria festival","evidenza":true},{"id":"gioia-sagra-piliero-2026","titolo":"Sagra del Piliero","data":"2026-08-12","fine":null,"ora":"Serata","luogo":"Gioia dei Marsi","area":"Gioia dei Marsi","categoria":"Gastronomia","dettaglio":"Appuntamento gastronomico della tradizione gioiese inserito nel cartellone estivo del territorio.","prezzo":"Evento gastronomico","evidenza":false},{"id":"tagliacozzo-belinda-davids","titolo":"Belinda Davids & Orchestra","data":"2026-08-13","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Live orchestrale del Tagliacozzo Festival 2026.","prezzo":"Biglietteria festival","evidenza":false},{"id":"pescina-festa-assunta-san-luigi-2026","titolo":"Festa della Madonna Assunta e San Luigi Gonzaga","data":"2026-08-13","fine":"2026-08-14","ora":"Programma in aggiornamento","luogo":"Pescina","area":"Pescina","categoria":"Segnalazione","dettaglio":"Festa cittadina di agosto segnalata nel calendario estivo pescinese; dettagli e orari da confermare.","prezzo":"Ingresso libero","evidenza":false},{"id":"ortona-marsi-sagra-pappardelle-2026","titolo":"Sagra delle Pappardelle","data":"2026-08-13","fine":null,"ora":"Serata","luogo":"Ortona dei Marsi","area":"Ortona dei Marsi","categoria":"Gastronomia","dettaglio":"Appuntamento gastronomico estivo nel borgo, utile per la sezione eventi e sagre dei paesi limitrofi.","prezzo":"Evento gastronomico","evidenza":false},{"id":"scurcola-bach-violoncello","titolo":"Bach e il violoncello","data":"2026-08-14","fine":null,"ora":"21:15","luogo":"Chiesa S. Maria della Vittoria, Scurcola Marsicana","area":"Scurcola Marsicana","categoria":"Musica","dettaglio":"Tappa Festiv'Alba 2026 a Scurcola Marsicana.","prezzo":"Festiv'Alba 2026","evidenza":false},{"id":"tagliacozzo-turandot","titolo":"Turandot non esiste","data":"2026-08-14","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Teatro","dettaglio":"Spettacolo nel calendario del Festival Internazionale di Mezza Estate.","prezzo":"Biglietteria festival","evidenza":false},{"id":"bisegna-festa-san-rocco-2026","titolo":"Festa di San Rocco","data":"2026-08-14","fine":"2026-08-16","ora":"Programma in aggiornamento","luogo":"Bisegna","area":"Bisegna","categoria":"Segnalazione","dettaglio":"Tre giornate di festa patronale e appuntamenti locali nell'area del Giovenco.","prezzo":"Ingresso libero","evidenza":false},{"id":"pescina-miele-parco-3","titolo":"Alla scoperta del miele del Parco Sirente Velino","data":"2026-08-16","fine":null,"ora":"Orario da confermare","luogo":"Pescina","area":"Pescina","categoria":"Territorio","dettaglio":"Appuntamento Divertilento online 2026 dedicato alle produzioni del Parco.","prezzo":"Dettagli in aggiornamento","evidenza":false},{"id":"pescasseroli-bandabardo-2026","titolo":"Bandabardo","data":"2026-08-16","fine":null,"ora":"Serata","luogo":"Pescasseroli","area":"Pescasseroli","categoria":"Musica","dettaglio":"Concerto estivo segnalato nel calendario eventi dell'area Marsica-Parco, da verificare negli orari a ridosso della data.","prezzo":"Programma estate","evidenza":true},{"id":"tagliacozzo-concerto-alba","titolo":"Concerto all'alba","data":"2026-08-17","fine":null,"ora":"06:00","luogo":"Santuario Madonna dell'Oriente, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Concerto mattutino del Festival Internazionale di Mezza Estate.","prezzo":"Biglietteria festival","evidenza":false},{"id":"elena-sparta","titolo":"Elena di Sparta","data":"2026-08-17","fine":null,"ora":"18:00","luogo":"Castello Borgo Medievale, Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Spettacolo nel borgo medievale di Alba Fucens.","prezzo":"10 euro","evidenza":false},{"id":"tagliacozzo-enrico-brignano","titolo":"Enrico Brignano - Bello di mamma 2026","data":"2026-08-17","fine":null,"ora":"21:30","luogo":"Piazza Duca degli Abruzzi, Tagliacozzo","area":"Tagliacozzo","categoria":"Teatro","dettaglio":"Spettacolo di Enrico Brignano nel cartellone estivo di Tagliacozzo.","prezzo":"Biglietteria festival","evidenza":true},{"id":"mistero-contessa","titolo":"Il mistero della Contessa di Alba Fucens","data":"2026-08-18","fine":null,"ora":"18:00","luogo":"Anfiteatro Romano di Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Spettacolo nell'Anfiteatro Romano di Alba Fucens, Massa d'Albe.","prezzo":"25 euro","evidenza":false},{"id":"tagliacozzo-tony-hadley","titolo":"Tony Hadley Live in Symphony","data":"2026-08-18","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Concerto sinfonico di Tony Hadley al Tagliacozzo Festival.","prezzo":"Biglietteria festival","evidenza":true},{"id":"due-come-noi","titolo":"Due come noi","data":"2026-08-19","fine":null,"ora":"18:00","luogo":"Castello Borgo Medievale, Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Appuntamento della rassegna nel borgo medievale di Alba Fucens.","prezzo":"10 euro","evidenza":false},{"id":"tagliacozzo-de-andre","titolo":"De Andre canta De Andre","data":"2026-08-19","fine":null,"ora":"21:30","luogo":"Piazza Duca degli Abruzzi, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Concerto in Piazza Duca degli Abruzzi nel programma estivo di Tagliacozzo.","prezzo":"Biglietteria festival","evidenza":false},{"id":"pescina-festival-siloniano-2026","titolo":"Festival Siloniano","data":"2026-08-20","fine":"2026-08-23","ora":"Programma in aggiornamento","luogo":"Pescina","area":"Pescina","categoria":"Cultura","dettaglio":"Rassegna culturale dedicata a Ignazio Silone, inserita nel calendario estivo cittadino.","prezzo":"Programma culturale","evidenza":false},{"id":"kitchen-stories","titolo":"Kitchen Stories","data":"2026-08-21","fine":null,"ora":"18:00","luogo":"Castello Borgo Medievale, Alba Fucens","area":"Alba Fucens","categoria":"Teatro","dettaglio":"Spettacolo nel borgo medievale di Alba Fucens.","prezzo":"10 euro","evidenza":false},{"id":"tagliacozzo-diario-narcisista","titolo":"Diario di un narcisista perbene","data":"2026-08-21","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Teatro","dettaglio":"Spettacolo teatrale del Tagliacozzo Festival 2026.","prezzo":"Biglietteria festival","evidenza":false},{"id":"starman","titolo":"Starman","data":"2026-08-22","fine":null,"ora":"21:00","luogo":"Castello Orsini, Avezzano","area":"Avezzano","categoria":"Musica","dettaglio":"Spettacolo conclusivo ad Avezzano per Dal Tramonto all'Alba OFF.","prezzo":"15/22 euro","evidenza":false},{"id":"tagliacozzo-francesco-gabbani","titolo":"Francesco Gabbani - Live Tour 2026","data":"2026-08-22","fine":null,"ora":"21:30","luogo":"Piazza Duca degli Abruzzi, Tagliacozzo","area":"Tagliacozzo","categoria":"Musica","dettaglio":"Concerto del Live Tour 2026 nel calendario estivo di Tagliacozzo.","prezzo":"Biglietteria festival","evidenza":true},{"id":"pescina-miele-parco-4","titolo":"Alla scoperta del miele del Parco Sirente Velino","data":"2026-08-22","fine":null,"ora":"Orario da confermare","luogo":"Pescina","area":"Pescina","categoria":"Territorio","dettaglio":"Ultimo appuntamento indicato per Pescina nel circuito Divertilento online 2026.","prezzo":"Dettagli in aggiornamento","evidenza":false},{"id":"luco-fred-de-palma","titolo":"Fred De Palma","data":"2026-08-22","fine":null,"ora":"Orario da confermare","luogo":"Luco dei Marsi","area":"Luco dei Marsi","categoria":"Musica","dettaglio":"Concerto per la festa patronale in onore di Maria SS. dell'Ospedale e dei Santi Protettori.","prezzo":"Ingresso libero","evidenza":true},{"id":"carsoli-fausto-leali","titolo":"Fausto Leali","data":"2026-08-23","fine":null,"ora":"21:30","luogo":"Piazza della Liberta, Carsoli","area":"Carsoli","categoria":"Musica","dettaglio":"Concerto gratuito per il finale delle feste patronali; orario da verificare a ridosso dell'evento.","prezzo":"Ingresso gratuito","evidenza":true},{"id":"luco-le-vibrazioni","titolo":"Le Vibrazioni","data":"2026-08-23","fine":null,"ora":"Orario da confermare","luogo":"Luco dei Marsi","area":"Luco dei Marsi","categoria":"Musica","dettaglio":"Concerto della festa patronale, indicato tra le date live ufficiali dell'artista.","prezzo":"Ingresso libero","evidenza":true},{"id":"celano-fedez-summer-fest","titolo":"Fedez - S.M. Summer Fest","data":"2026-08-26","fine":null,"ora":"21:30","luogo":"Piazza IV Novembre, Celano","area":"Celano","categoria":"Musica","dettaglio":"Concerto gratuito indicato come appuntamento principale del calendario estivo cittadino.","prezzo":"Ingresso gratuito","evidenza":true},{"id":"tagliacozzo-aldo-cazzullo-francesco","titolo":"Aldo Cazzullo - Francesco","data":"2026-08-29","fine":null,"ora":"21:15","luogo":"Chiostro di San Francesco, Tagliacozzo","area":"Tagliacozzo","categoria":"Cultura","dettaglio":"Evento conclusivo del Festival Internazionale di Mezza Estate 2026.","prezzo":"Biglietteria festival","evidenza":false},{"id":"scurcola-leo-gassmann","titolo":"Leo Gassmann","data":"2026-08-29","fine":null,"ora":"Orario da confermare","luogo":"Piazza Risorgimento, Scurcola Marsicana","area":"Scurcola Marsicana","categoria":"Musica","dettaglio":"Concerto gratuito indicato nelle liste eventi estivi 2026.","prezzo":"Ingresso gratuito","evidenza":true},{"id":"san-benedetto-marsi-festa-santa-maria-2026","titolo":"Festa di Santa Maria Goretti","data":"2026-08-29","fine":"2026-08-30","ora":"Programma in aggiornamento","luogo":"San Benedetto dei Marsi","area":"San Benedetto dei Marsi","categoria":"Segnalazione","dettaglio":"Festa locale di fine agosto con programma in aggiornamento, utile per ampliare il radar eventi dei comuni limitrofi.","prezzo":"Ingresso libero","evidenza":false},{"id":"trasacco-sal-da-vinci","titolo":"Sal Da Vinci","data":"2026-09-01","fine":null,"ora":"21:00","luogo":"Piazza Matteotti, Trasacco","area":"Trasacco","categoria":"Musica","dettaglio":"Concerto gratuito nell'ambito delle feste patronali e degli appuntamenti estivi.","prezzo":"Ingresso gratuito","evidenza":true}]}</script>
+  <!-- dati:eventi-json:fine -->
+</body>
+</html>
